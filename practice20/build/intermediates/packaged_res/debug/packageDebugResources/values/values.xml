@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="grey">#808080</color>
+    <color name="primary">#242424</color>
+    <color name="shadow">#8A959E</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Practice 20</string>
+    <string name="empty_quotes">Список цитат пуст</string>
+    <style name="Theme.Practice20" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

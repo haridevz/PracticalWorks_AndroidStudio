@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.practice20-mergeDebugResources-25:/layout/item_quote.xml",
+        "source": "com.example.practice20-main-28:/layout/item_quote.xml"
+    },
+    {
+        "merged": "com.example.practice20-mergeDebugResources-25:/layout/activity_main.xml",
+        "source": "com.example.practice20-main-28:/layout/activity_main.xml"
+    }
+]

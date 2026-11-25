@@ -1,0 +1,17 @@
+com.example.practice20
+color grey
+color primary
+color shadow
+color white
+font nunito_sans
+font nunito_sans_variable
+id authorTextView
+id messageTextView
+id progressBar
+id quoteTextView
+id quotesRecyclerView
+layout activity_main
+layout item_quote
+string app_name
+string empty_quotes
+style Theme_Practice20

@@ -1,0 +1,8 @@
+com.example.practice21-pngs-0 E:\AndroidFinishings\practice21\build\generated\res\pngs\debug
+com.example.practice21-updated_navigation_xml-1 E:\AndroidFinishings\practice21\build\generated\updated_navigation_xml\debug
+com.example.practice21-packageDebugResources-2 E:\AndroidFinishings\practice21\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.practice21-packageDebugResources-3 E:\AndroidFinishings\practice21\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.practice21-debug-4 E:\AndroidFinishings\practice21\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.practice21-debug-5 E:\AndroidFinishings\practice21\src\debug\res
+com.example.practice21-main-6 E:\AndroidFinishings\practice21\src\main\res
+gradleHome-0 C:\Users\debug\.gradle

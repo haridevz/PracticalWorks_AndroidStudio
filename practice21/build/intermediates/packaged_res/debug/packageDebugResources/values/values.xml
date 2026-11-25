@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_font">#303030</color>
+    <color name="button_shadow">#40303030</color>
+    <color name="grey">#808080</color>
+    <color name="grey_2">#909090</color>
+    <color name="grey_4">#BDBDBD</color>
+    <color name="primary">#242424</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Practice 21</string>
+    <string name="empty_quotes">Список цитат пуст</string>
+    <string name="error_empty_fields">Введите email и пароль</string>
+    <string name="error_invalid_credentials">Неверный email или пароль</string>
+    <string name="error_no_connection">Нет соединения с сервером</string>
+    <string name="error_server">Ошибка сервера (HTTP %1$d)</string>
+    <string name="login_button">Log in</string>
+    <string name="login_email_label">Email</string>
+    <string name="login_greeting">Hello !</string>
+    <string name="login_logo_description">Логотип</string>
+    <string name="login_password_label">Password</string>
+    <string name="login_toggle_password">Показать или скрыть пароль</string>
+    <string name="login_welcome">WELCOME BACK</string>
+    <style name="Theme.Practice21" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/white</item>
+        <item name="android:statusBarColor">@color/white</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.practice20-mergeDebugResources-24:/values-v23/values-v23.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\debug\\.gradle\\caches\\9.8.1\\transforms\\8bfdfb4e2eea4d65d7db430089c223bb\\transformed\\cardview-1.0.0\\res\\values-v23\\values-v23.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "4",
+                        "endColumns": "12",
+                        "endOffsets": "200"
+                    }
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,118 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.practice19"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+7-->INJECTED
+8        android:minSdkVersion="24"
+8-->INJECTED
+9        android:targetSdkVersion="36" />
+9-->INJECTED
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:4:5-67
+11-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:4:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.practice19.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.practice19.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:6:5-19:19
+20        android:allowBackup="true"
+20-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:7:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.1] C:\Users\debug\.gradle\caches\9.8.1\transforms\ee54070bf8944c6024b7fe8f57524fdf\transformed\core-1.13.1\AndroidManifest.xml:28:18-86
+22        android:debuggable="true"
+23        android:extractNativeLibs="false"
+23-->INJECTED
+24        android:label="Practice 19"
+24-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:8:9-36
+25        android:testOnly="true"
+26        android:theme="@android:style/Theme.DeviceDefault.Light.NoActionBar"
+26-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:10:9-77
+27        android:usesCleartextTraffic="true" >
+27-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:9:9-44
+28        <activity
+28-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:11:9-18:20
+29            android:name="com.example.practice19.MainActivity"
+29-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:12:13-41
+30            android:exported="true" >
+30-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:13:13-36
+31            <intent-filter>
+31-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:14:13-17:29
+32                <action android:name="android.intent.action.MAIN" />
+32-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:15:17-69
+32-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:15:25-66
+33
+34                <category android:name="android.intent.category.LAUNCHER" />
+34-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:16:17-77
+34-->E:\AndroidFinishings\practice19\src\main\AndroidManifest.xml:16:27-74
+35            </intent-filter>
+36        </activity>
+37
+38        <provider
+38-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+39            android:name="androidx.startup.InitializationProvider"
+39-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:25:13-67
+40            android:authorities="com.example.practice19.androidx-startup"
+40-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:26:13-68
+41            android:exported="false" >
+41-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:27:13-37
+42            <meta-data
+42-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+43                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+43-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+44                android:value="androidx.startup" />
+44-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+45        </provider>
+46
+47        <receiver
+47-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+48            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+48-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+49            android:directBootAware="false"
+49-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+50            android:enabled="true"
+50-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+51            android:exported="true"
+51-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+52            android:permission="android.permission.DUMP" >
+52-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+53            <intent-filter>
+53-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+54                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+54-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+54-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+55            </intent-filter>
+56            <intent-filter>
+56-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+57                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+57-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+57-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+58            </intent-filter>
+59            <intent-filter>
+59-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+60                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+60-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+60-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+61            </intent-filter>
+62            <intent-filter>
+62-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+63                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+63-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\debug\.gradle\caches\9.8.1\transforms\9e4c60fde3eca5b24e33c0a8b3ead7e6\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+64            </intent-filter>
+65        </receiver>
+66    </application>
+67
+68</manifest>
