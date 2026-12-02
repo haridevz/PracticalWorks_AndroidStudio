@@ -1,4 +1,4 @@
-#Wed Nov 25 16:10:35 MSK 2026
+#Wed Dec 02 13:46:54 MSK 2026
 base.0=E\:\\AndroidFinishings\\practice21\\build\\intermediates\\dex\\debug\\mergeExtDexDebug\\classes.dex
 base.1=E\:\\AndroidFinishings\\practice21\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\0\\classes.dex
 base.2=E\:\\AndroidFinishings\\practice21\\build\\intermediates\\dex\\debug\\mergeProjectDexDebug\\12\\classes.dex

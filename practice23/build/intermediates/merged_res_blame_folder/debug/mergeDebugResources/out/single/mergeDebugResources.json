@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_ic_eye.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/layout_activity_profile.xml.flat",
+        "source": "com.example.practice23-main-26:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/layout_view_profile_details.xml.flat",
+        "source": "com.example.practice23-main-26:/layout/view_profile_details.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_bg_avatar.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/bg_avatar.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/font_nunito_sans.xml.flat",
+        "source": "com.example.practice23-main-26:/font/nunito_sans.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/font_merriweather.xml.flat",
+        "source": "com.example.practice23-main-26:/font/merriweather.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/font_merriweather_variable.ttf.flat",
+        "source": "com.example.practice23-main-26:/font/merriweather_variable.ttf"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_ic_eye_off.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/ic_eye_off.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/layout_activity_login.xml.flat",
+        "source": "com.example.practice23-main-26:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_ic_logout.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_ic_user.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/ic_user.xml"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/font_nunito_sans_variable.ttf.flat",
+        "source": "com.example.practice23-main-26:/font/nunito_sans_variable.ttf"
+    },
+    {
+        "merged": "com.example.practice23-debug-24:/drawable_ic_logo.xml.flat",
+        "source": "com.example.practice23-main-26:/drawable/ic_logo.xml"
+    }
+]

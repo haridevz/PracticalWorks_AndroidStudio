@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.practice23-mergeDebugResources-23:/layout/activity_profile.xml",
+        "source": "com.example.practice23-main-26:/layout/activity_profile.xml"
+    },
+    {
+        "merged": "com.example.practice23-mergeDebugResources-23:/layout/activity_login.xml",
+        "source": "com.example.practice23-main-26:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.practice23-mergeDebugResources-23:/layout/view_profile_details.xml",
+        "source": "com.example.practice23-main-26:/layout/view_profile_details.xml"
+    }
+]

@@ -1,0 +1,1213 @@
+12-02 10:47:51.697  5420  5459 I TestRunner: started: successfulLoginOpensQuotes(com.example.practice21.LoginActivityTest)
+12-02 10:47:51.711  2685  2779 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=79ad7575-6653-4566-9ec9-f3b0b10df00c, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim,data_upgrade- } ]
+12-02 10:47:51.730  2685  2685 D WM-Processor: suh 79ad7575-6653-4566-9ec9-f3b0b10df00c executed; reschedule = false
+12-02 10:47:51.732  2685  2685 D WM-SystemJobService: 79ad7575-6653-4566-9ec9-f3b0b10df00c executed on JobScheduler
+12-02 10:47:51.758  1801  4479 D TrafficStats: tagSocket(239) with statsTag=0x8006401, statsUid=-1
+12-02 10:47:51.759  5420  5459 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-02 10:47:51.767  2685  3754 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f495/lottie.json
+12-02 10:47:51.767  2685  3754 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f495/lottie.json)
+12-02 10:47:51.775  2685  3762 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f48c/lottie.json
+12-02 10:47:51.775  2685  3762 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f48c/lottie.json)
+12-02 10:47:51.821  2685  3607 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f49f/lottie.json
+12-02 10:47:51.822  2685  3607 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f49f/lottie.json)
+12-02 10:47:51.837  1473  1473 W CardCollectorJobService: refreshJob, cancel job.
+12-02 10:47:51.838  1473  1473 W BatteryWidgetPhenotypeCommitListener: Phenotype flag updated = true
+12-02 10:47:51.842   697   920 W Parcel  : Expecting binder but got null!
+12-02 10:47:51.844  1473  1473 W BatteryPhenotypeCommitListener: pheotype flag is update success=true
+12-02 10:47:51.844   503   521 W ziparchive: Unable to open '/data/app/~~fKz4n8Qwyp4mmHbkqpn59Q==/com.example.practice21.test-dzt9_cetv2FYovMC17BS9g==/base.dm': No such file or directory
+12-02 10:47:51.845   503   521 I ActivityTaskManager: Displayed com.example.practice21.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity: +658ms
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: dump configurations:
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: 	isFeatureEnabled:true
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: 	dataFetchInterval:60
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: 	dataRetentionDays:9
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: 	grantExactAlarmPermission:true
+12-02 10:47:51.851  1473  1473 W BatteryPhenotypeCommitListener: has 2 listeners
+12-02 10:47:51.863  2685  3754 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2763_fe0f/lottie.json
+12-02 10:47:51.863  2685  3754 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2763_fe0f/lottie.json)
+12-02 10:47:51.868  1214  1452 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-02 10:47:51.902   848   902 V SettingsSearchProvider: com.android.settings.security.ScreenPinningSettings$2@8f9a7d tried to add an empty non-indexable key
+12-02 10:47:51.907  1159  5381 I PTCommittedOperation: Receive new configuration for com.google.android.gms.trustlet_place#com.google.android.gms
+12-02 10:47:51.908  1159  5381 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.919   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureScreenPreferenceController
+12-02 10:47:51.920   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureScreenPreferenceController
+12-02 10:47:51.923   848  4738 D SlicesIndexer: Slices already indexed - returning.
+12-02 10:47:51.924  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.924  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.924  1801  5497 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-02 10:47:51.924  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.924  1801  5497 I SyncIntentOperation: (REDACTED) Handling the intent: %s.
+12-02 10:47:51.927  1801  5462 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-02 10:47:51.927  1801  5462 I MlBenchmarkInstaller: (REDACTED) Intent: %s
+12-02 10:47:51.927  1801  5462 I MlBenchmarkInstaller: (REDACTED) COMMITTED Extra package name: %s
+12-02 10:47:51.928  1801  5462 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.930  1801  5462 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:51.931  1801  5462 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:51.931  1801  5462 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:51.931  1801  5462 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:51.931  1801  5461 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-02 10:47:51.935  2685  3762 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/2764_fe0f_200d_1fa79/lottie.json
+12-02 10:47:51.935  2685  3762 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/2764_fe0f_200d_1fa79/lottie.json)
+12-02 10:47:51.939   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.slices.SlicePreferenceController
+12-02 10:47:51.939   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.slices.SlicePreferenceController
+12-02 10:47:51.939   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
+12-02 10:47:51.939   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.PreviouslyConnectedDevicePreferenceController
+12-02 10:47:51.940   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
+12-02 10:47:51.940   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.PreviouslyConnectedDevicePreferenceController
+12-02 10:47:51.941   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AdvancedConnectedDeviceController
+12-02 10:47:51.941   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AdvancedConnectedDeviceController
+12-02 10:47:51.941   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.DiscoverableFooterPreferenceController
+12-02 10:47:51.941   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.DiscoverableFooterPreferenceController
+12-02 10:47:51.949   503   525 W InputManager-JNI: Input channel object 'eb02def Splash Screen com.example.practice21.test (client)' was disposed without first being removed with the input manager!
+12-02 10:47:51.952  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: PRE_ON_CREATE
+12-02 10:47:51.952  5420  5420 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-02 10:47:51.955   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.WebActionCategoryController
+12-02 10:47:51.955   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.InstantAppWebActionPreferenceController
+12-02 10:47:51.955   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.InstantAppAccountPreferenceController
+12-02 10:47:51.956   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.WebActionCategoryController
+12-02 10:47:51.956   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.InstantAppWebActionPreferenceController
+12-02 10:47:51.956   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.InstantAppAccountPreferenceController
+12-02 10:47:51.957  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: CREATED
+12-02 10:47:51.957  5420  5420 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=com.example.practice21.LoginActivity@254dc04
+12-02 10:47:51.958  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: STARTED
+12-02 10:47:51.958  5420  5420 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=com.example.practice21.LoginActivity@254dc04
+12-02 10:47:51.959  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: RESUMED
+12-02 10:47:51.959  5420  5420 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=com.example.practice21.LoginActivity@254dc04
+12-02 10:47:51.959   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.DomainAppPreferenceController
+12-02 10:47:51.960   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.managedomainurls.DomainAppPreferenceController
+12-02 10:47:51.967  5420  5475 W Parcel  : Expecting binder but got null!
+12-02 10:47:51.975   848   902 V SettingsSearchProvider: com.android.settings.development.featureflags.FeatureFlagsDashboard$1@6101b5d tried to add an empty non-indexable key
+12-02 10:47:51.978   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PickupGesturePreferenceController
+12-02 10:47:51.979   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonPreviewPreferenceController
+12-02 10:47:51.980   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PickupGesturePreferenceController
+12-02 10:47:51.980   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonPreviewPreferenceController
+12-02 10:47:51.980   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonLocationPreferenceController
+12-02 10:47:51.980   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonGesturePreferenceController
+12-02 10:47:51.980   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonLocationPreferenceController
+12-02 10:47:51.980   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonGesturePreferenceController
+12-02 10:47:51.980   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuSizePreferenceController
+12-02 10:47:51.980   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuSizePreferenceController
+12-02 10:47:51.982   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuFadePreferenceController
+12-02 10:47:51.982   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuTransparencyPreferenceController
+12-02 10:47:51.982   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonFooterPreferenceController
+12-02 10:47:51.983   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuFadePreferenceController
+12-02 10:47:51.983   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.FloatingMenuTransparencyPreferenceController
+12-02 10:47:51.985   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.emergency.MoreSettingsPreferenceController
+12-02 10:47:51.985   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonFooterPreferenceController
+12-02 10:47:51.987   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.emergency.EmergencyGestureEntrypointPreferenceController
+12-02 10:47:51.987   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.emergency.MoreSettingsPreferenceController
+12-02 10:47:51.987   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.emergency.EmergencyGestureEntrypointPreferenceController
+12-02 10:47:51.989   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
+12-02 10:47:51.989   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.UserDictionaryListPreferenceController
+12-02 10:47:51.993   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioPreferenceController
+12-02 10:47:51.993  1159  2260 I PkgUpdateTaskChimeraSvc: (REDACTED) Scheduling Phenotype config package catchup updates to be %d seconds from now (%d)
+12-02 10:47:51.994  1159  2260 I HeterodyneSyncer: (REDACTED) Finished notifying packages after sync. syncLatency: %d
+12-02 10:47:52.003   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioWiredHeadphonesController
+12-02 10:47:52.011  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.011  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.012   848   902 V SettingsSearchProvider: com.android.settings.backup.PrivacySettings$1@ab1421b tried to add an empty non-indexable key
+12-02 10:47:52.012  1801  5497 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-02 10:47:52.013  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.013  1801  5378 I SyncIntentOperation: (REDACTED) Handling the intent: %s.
+12-02 10:47:52.019  1801  5378 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-02 10:47:52.020  1296  1296 I PhenotypeModule: PhenotypeModule.receiveBroadcast():584 onReceive() urgent = false
+12-02 10:47:52.022  1296  1296 I PhenotypeModule: PhenotypeModule.maybeFetchAndUpdate():272 maybeFetchAndUpdate: start new task to fetch
+12-02 10:47:52.024  1801  5378 I MlBenchmarkInstaller: (REDACTED) Intent: %s
+12-02 10:47:52.024  1801  5378 I MlBenchmarkInstaller: (REDACTED) COMMITTED Extra package name: %s
+12-02 10:47:52.024  2685  2797 I BugleRcsProvisioning: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-02 10:47:52.026  1801  5378 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.036  1801  5492 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.037  1214  1452 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-02 10:47:52.037  2685  2779 D WM-GreedyScheduler: Cancelling work ID 79ad7575-6653-4566-9ec9-f3b0b10df00c
+12-02 10:47:52.043   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioPreferenceController
+12-02 10:47:52.043   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioWiredHeadphonesController
+12-02 10:47:52.043  2685  2779 D WM-GreedyScheduler: Ignoring {WorkSpec: 0009a81e-25e5-4809-a37a-3eb4598ce9af}. Requires device idle.
+12-02 10:47:52.043  2685  2779 D WM-GreedyScheduler: Ignoring {WorkSpec: ed0545a4-6ade-4989-8d22-5ba08042c0c4}. Requires device idle.
+12-02 10:47:52.043  2685  2779 D WM-GreedyScheduler: Ignoring {WorkSpec: 4fdf77db-2dca-43d4-9725-1739b7014022}. Requires device idle.
+12-02 10:47:52.043  2685  2779 D WM-GreedyScheduler: Ignoring {WorkSpec: 2ddaaa52-efc6-433d-b08e-43d26cca7eb6}. Requires device idle.
+12-02 10:47:52.043  2685  2779 D WM-GreedyScheduler: Ignoring {WorkSpec: e0ec6763-e289-445e-aed6-485ac46433d4}. Requires ContentUri triggers.
+12-02 10:47:52.052  2685  3607 D epqa    : Starting download: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f494/lottie.json
+12-02 10:47:52.052  2685  3607 V epqa    : Is http uri, downloading (uri: https://fonts.gstatic.com/s/e/notoemoji/16.0/1f494/lottie.json)
+12-02 10:47:52.057  1801  5378 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-02 10:47:52.066  2685  2797 I BugleRcsProvisioning: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 33, newAvailability: 33, hint: CSLIB_PHENOTYPE_UPDATE
+12-02 10:47:52.067   848  4738 D SettingsSliceProvider: provide 44 non-public slices
+12-02 10:47:52.068  1214  1452 W TimedProcessReaper: Scheduling killing of process to refresh configuration
+12-02 10:47:52.076  2685  3754 I BugleRcsProvisioning: scheduleProvisioningForEligibleSims
+12-02 10:47:52.081  2685  3764 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled because the configuration indicates the user or device is permanently banned, lastAvailabilityLocal is RCS is disabled because the configuration indicates the user or device is permanently banned, simId hash = -3618717444824412929, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-02 10:47:52.087  5420  5420 I AssistStructure: Flattened final assist data: 1860 bytes, containing 1 windows, 9 views
+12-02 10:47:52.088  2685  2797 I dath    : scheduleProvisioningForEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-02 10:47:52.088  2685  2797 I dath    : scheduleProvisioningForAllEligibleSims: operationTrigger: 2 bugle trigger event: 9
+12-02 10:47:52.101   503   521 W ziparchive: Unable to open '/data/app/~~oksP5oBBNGCq3xWnGblTEQ==/com.example.practice21-kjDWdloxxYSTfg6V_ptt7w==/base.dm': No such file or directory
+12-02 10:47:52.101   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.AssistGestureSettingsPreferenceController
+12-02 10:47:52.101   848  1184 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.102  5420  5420 D RootViewPicker: Root not ready - waiting: 10ms for one to appear.
+12-02 10:47:52.106   848  4738 D SlicesIndexer: Slices already indexed - returning.
+12-02 10:47:52.107   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.trustagent.TrustAgentsPreferenceController
+12-02 10:47:52.113   848   902 V SettingsSearchProvider: com.android.settings.accessibility.ToggleReduceBrightColorsPreferenceFragment$1@79ef64 tried to add an empty non-indexable key
+12-02 10:47:52.113   503   521 I ActivityTaskManager: Displayed com.example.practice21/.LoginActivity: +322ms
+12-02 10:47:52.113  5420  5420 D RootViewPicker: Root not ready - waiting: 25ms for one to appear.
+12-02 10:47:52.114  1801  5492 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.114  1801  5492 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.114  1801  5492 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.122   848   902 V SettingsSearchProvider: com.google.android.settings.gestures.columbus.ColumbusSettings$1@5296e82 tried to add an empty non-indexable key
+12-02 10:47:52.123   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.AssistGestureSettingsPreferenceController
+12-02 10:47:52.125   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.126   848  4738 D SettingsSliceProvider: Allowlisting 60 uris to 3 pkgs.
+12-02 10:47:52.127   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.134   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.trustagent.TrustAgentsPreferenceController
+12-02 10:47:52.134   503   518 W InputManager-JNI: Input channel object 'c08fe10 Splash Screen com.example.practice21 (client)' was disposed without first being removed with the input manager!
+12-02 10:47:52.134   848  1184 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.134   848  1184 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.136   848   902 V SettingsSearchProvider: com.android.settings.display.ColorModePreferenceFragment$3@5607bef tried to add an empty non-indexable key
+12-02 10:47:52.138  1296  1296 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-02 10:47:52.138  1159  5555 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.138  1159  5556 I PTCommittedOperation: Receive new configuration for com.google.android.gms.cast
+12-02 10:47:52.139   848   902 V SettingsSearchProvider: com.android.settings.emergency.EmergencyGestureSettings$1@e3ab185 tried to add an empty non-indexable key
+12-02 10:47:52.139   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.139   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.139   848   902 V SettingsSearchProvider: com.android.settings.gestures.AssistGestureSettings$1@8e2e80b tried to add an empty non-indexable key
+12-02 10:47:52.143   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.ButtonNavigationSettingsAssistController
+12-02 10:47:52.144  5420  5420 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131099692/com.example.practice21:id/emailEditText>
+12-02 10:47:52.146  1296  1296 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-02 10:47:52.146  5420  5420 I ViewInteraction: Performing 'replace text(sokolov)' action on view view.getId() is <2131099692/com.example.practice21:id/emailEditText>
+12-02 10:47:52.147  1296  1296 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.example.practice21, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-02 10:47:52.147  1296  1296 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-02 10:47:52.153  1296  1296 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-02 10:47:52.155  1159  2274 I HeterodyneSyncer: (REDACTED) Sync completed. fetchReason: %s, fetchPackageName: %s, syncErrorType: %s, individual sync errors: %s.
+12-02 10:47:52.157  1159  2274 I HeterodyneSyncer: (REDACTED) Finished notifying packages after sync. syncLatency: %d
+12-02 10:47:52.162   503  1921 W InputManager-JNI: Input channel object 'f1a785f com.example.practice21.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-02 10:47:52.164  2685  3764 I dath    : scheduleProvisioningForRcsProvisioningId: rcsProvisioningId: redacted-pii:sim_id[chars:20,last3:897] operationTrigger: 2 bugle trigger event: 9
+12-02 10:47:52.165   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessSeeAllPreferenceController
+12-02 10:47:52.166  2685  3764 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1 [CONTEXT thread_id=74 ]
+12-02 10:47:52.166  2685  3764 I dath    : RcsProvisioningTrigger: DR is active, initializing DR provisioning. DUAL_REG
+12-02 10:47:52.167  2685  2797 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1 [CONTEXT thread_id=55 ]
+12-02 10:47:52.168   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.ButtonNavigationSettingsAssistController
+12-02 10:47:52.172  5420  5420 I ViewInteraction: Performing 'replace text(12345678)' action on view view.getId() is <2131099710/com.example.practice21:id/passwordEditText>
+12-02 10:47:52.180   848   902 V SettingsSearchProvider: com.android.settings.connecteddevice.NfcAndPaymentFragment$1@8d5f9e7 tried to add an empty non-indexable key
+12-02 10:47:52.181   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleNotificationIllustrationPreferenceController
+12-02 10:47:52.181   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleNotificationPreferenceController
+12-02 10:47:52.182  1333  1352 I FuseDaemon: Background concurrent copying GC freed 62690(3381KB) AllocSpace objects, 2(40KB) LOS objects, 49% free, 2680KB/5360KB, paused 139us,10us total 389.954ms
+12-02 10:47:52.188  5420  5420 I ViewInteraction: Performing 'close keyboard' action on view view.getId() is <2131099710/com.example.practice21:id/passwordEditText>
+12-02 10:47:52.188   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppHeaderController
+12-02 10:47:52.188   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppButtonsController
+12-02 10:47:52.188   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppPolicyController
+12-02 10:47:52.188   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.PrimaryMonoPreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessPreferenceController
+12-02 10:47:52.190  5420  5420 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@4117571]
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.screenlock.LockScreenPreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenTimeoutPreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenSaverPreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForDisplaySettingsController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DisplayWhiteBalancePreferenceController
+12-02 10:47:52.190   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.NightDisplayPreferenceController
+12-02 10:47:52.194  2685  2797 I BugleRcsEngine: [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1 [CONTEXT thread_id=55 ]
+12-02 10:47:52.194  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2786 resetLanguages(): languages={zh-CN, zh-HK, zh-TW}, conditionName=enable_auto_half_width_period
+12-02 10:47:52.195  5420  5420 W CloseKeyboardAction: Attempting to close soft keyboard, while it is not shown.
+12-02 10:47:52.195  5420  5420 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@4117571]
+12-02 10:47:52.196  1296  1296 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear={zh-CN, zh-HK, zh-TW}, conditionName=enable_auto_half_width_period
+12-02 10:47:52.197  1296  1296 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():401 clearAdditionalImeDefsForCondition() clear tasks: []
+12-02 10:47:52.197  1296  1296 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():421 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-02 10:47:52.197  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2797 Clear cache for languages: {zh-CN, zh-HK, zh-TW}, changed=false
+12-02 10:47:52.197  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-02 10:47:52.197  5420  5420 I ViewInteraction: Performing 'single click' action on view view.getId() is <2131099703/com.example.practice21:id/loginButton>
+12-02 10:47:52.197  2685  2797 I BugleRcsProvisioning: RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+12-02 10:47:52.203  1296  1416 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdatesInternal():560 Latency of updating configurations from phenotype (experiment v4): 25
+12-02 10:47:52.203  1296  1416 I PhenotypeModule: PhenotypeModule.handlePhenotypeConfigurationUpdates():504 Latency of updating configurations from phenotype (ExperimentV4): 25
+12-02 10:47:52.204  2685  2797 I BugleRcsProvisioning: Checking isConfigServerUrlAvailable with simId: redacted-pii:sim_id[chars:20,last3:897], 
+12-02 10:47:52.204  2685  2797 I BugleRcsEngine: getConfigServerUrl with simId: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=55 ]
+12-02 10:47:52.205  2685  2797 I BugleRcsEngine: Using config server URL from csuu [CONTEXT log_prefix="ProvisioningServerUtil" thread_id=55 ]
+12-02 10:47:52.205   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ColorModePreferenceController
+12-02 10:47:52.205   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePreferenceController
+12-02 10:47:52.205  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+12-02 10:47:52.205   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DeviceStateAutoRotateOverviewController
+12-02 10:47:52.205   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenResolutionController
+12-02 10:47:52.205  1296  1296 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-02 10:47:52.205  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1095 Enabled entries are not changed: current=ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1776405732980_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1776405732980_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-02 10:47:52.205   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.PeakRefreshRatePreferenceController
+12-02 10:47:52.206   848  1184 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
+12-02 10:47:52.207   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.touch.TouchSensitivityPreferenceController
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotateSwitchBarController
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotatePreferenceController
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePermissionController
+12-02 10:47:52.209  1296  1544 I PhenotypeModule: PhenotypeModule.handleResult():374 fetchAndUpdate() : Success, hasFlags=true, fetchStatus=oqs[reason=BROADCAST, timestamp=1796208472020, isFullFetch=false, success=true, fetchedFlagsCount=87, deletedFlagsCount=89, isEmpty=false, isDelta=true, totalTime=189, failureMessage=null, registeredFormFactor=phone, fetchedFormFactor=phone, serverToken=CAMSSA1B15vyAAPvD8cZzz7ZHeg-A_4F2BIP_Q4PMw2kAw_tBv4f18jdAwTfBAQBBMwABAEEuxcEKQQBBLof9gPRFwREA_sDA_MAAw==]
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateCameraStateController
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateBatterySaverController
+12-02 10:47:52.209   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.AssistGestureSettingsPreferenceController
+12-02 10:47:52.210   848  1184 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SwipeToNotificationPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapPowerPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTwistPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.OneHandedEnablePreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.TapScreenGesturePreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapScreenPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PickupGesturePreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PowerMenuPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PreventRingingParentPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.ConversationListSummaryPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleSummaryNotificationPreferenceController
+12-02 10:47:52.210   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessController
+12-02 10:47:52.210  1296  1296 I AccessPointOrderHelper: AccessPointOrderHelper.updateCurrentDeviceMode():92 Enable foldable separate customization
+12-02 10:47:52.211  1296  1296 I PersonalizeTopBarHandler: PersonalizeTopBarHandler.loadPersonalizedAccessPoints():148 Load remained access points null
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2786 resetLanguages(): languages={ja-JP}, conditionName=ja_enable_12keys_toggle_only_mode
+12-02 10:47:52.211  1296  1296 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear={ja-JP}, conditionName=ja_enable_12keys_toggle_only_mode
+12-02 10:47:52.211  1296  1296 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():401 clearAdditionalImeDefsForCondition() clear tasks: []
+12-02 10:47:52.211  1296  1296 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():421 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2797 Clear cache for languages: {ja-JP}, changed=false
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-02 10:47:52.211  1296  1296 I InputMethodEntryManager: InputMethodEntryManager.updateEnabledInputMethodEntries():1095 Enabled entries are not changed: current=ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1776405732980_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}, pending=null, enabled=[ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1776405732980_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}]
+12-02 10:47:52.213  2685  2797 I BugleRcsProvisioning: RcsAvailability: Subscription Id: 1, simId: redacted-pii:sim_id[chars:20,last3:897], sipConnectionType: DUAL_REG, isRcsAvailable: false
+12-02 10:47:52.214  2415  4223 I Finsky:background: [113] DSC::L: Update all listeners for download <124:RUNNING:26%[26%]> in group com.android.vending:r5skBpDORlCwfI0llopvVA
+12-02 10:47:52.214  2415  4223 I Finsky:background: [113] DSC::L: Updating listener umu@30d4ef9 for download <124:RUNNING:26%[26%]>
+12-02 10:47:52.215  2685  2797 I BugleRcsProvisioning: updateAvailabilityForRcsProvisioningId. SimId: redacted-pii:sim_id[chars:20,last3:897], currentAvailability: 33, newAvailability: 33, hint: NO_HINT
+12-02 10:47:52.215  2415  4223 I Finsky:background: [113] DSC::L: Updating listener DownloadServiceManagerListener::shy@82761c0 for download <124:RUNNING:26%[26%]>
+12-02 10:47:52.215  2415  4223 I Finsky:background: [113] DSC::L: Updating listener DownloadServiceManagerListener::anhj@8e38bbb for download <124:RUNNING:26%[26%]>
+12-02 10:47:52.215  2415  4223 I Finsky:background: [113] DS: Received onProgress request_id=124
+12-02 10:47:52.215  2415  4223 I Finsky:background: [113] RM: receive resource status onProgress download_request_id=124, group_id=com.android.vending.apk reason: su_auto_update isid: r5skBpDORlCwfI0llopvVA, status_code=RESOURCE_STATUS_IN_PROGRESS, legacy_status_code=192, size: 5334696/20226490
+12-02 10:47:52.215  2023  2023 I PhenotypeBackgroundRecv: Skipping com.google.android.libraries.personalization.footprints#com.google.android.googlequicksearchbox which doesn't use ProcessStable flags.
+12-02 10:47:52.216  2685  3754 I BugleRcsProvisioning: RcsProvisioningTrigger: onRcsAvailabilityUpdate : availability is updated to RCS is disabled because the configuration indicates the user or device is permanently banned, lastAvailabilityLocal is RCS is disabled because the configuration indicates the user or device is permanently banned, simId hash = -3618717444824412929, simId = redacted-pii:sim_id[chars:20,last3:897], isPev3Enabled = true
+12-02 10:47:52.216   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.RedactNotificationPreferenceController
+12-02 10:47:52.217  2415  4223 I Finsky:background: [113] DS::IDC: updateWith: <124:RUNNING:26%[26%]>
+12-02 10:47:52.220   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.RedactNotificationPreferenceController
+12-02 10:47:52.220  2415  2679 I Finsky:background: [59] RM: getStatus resourceRequestId=c844dd3f-5574-42c4-beff-a583beb091cd requestId=124 package=com.android.vending artifact=com.android.vending.apk isid=r5skBpDORlCwfI0llopvVA
+12-02 10:47:52.220  2415  2679 I Finsky:background: [59] DSC: reviveDownload(124)
+12-02 10:47:52.221  2415  2679 I Finsky:background: [59] DS: reviveDownload(request_id=124)
+12-02 10:47:52.224  2415  4223 I Finsky:background: [113] DS: DS: onReviveDownload(request_id=124, files_to_download=[com.android.vending.apk(size:20226490)], context[group_id=com.android.vending:r5skBpDORlCwfI0llopvVA], display_data[invisible=true, title=Google Play Store], network_restrictions=UNMETERED_ONLY status=running, bytes_downloaded=5334696, total_bytes=20226490, retry[count=0, next_retry=n/a])
+12-02 10:47:52.224   848   902 V SettingsSearchProvider: com.android.settings.wifi.WifiSettings$4@fe4d83 tried to add an empty non-indexable key
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessSeeAllPreferenceController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleNotificationIllustrationPreferenceController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleNotificationPreferenceController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppHeaderController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppButtonsController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppPolicyController
+12-02 10:47:52.224   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.PrimaryMonoPreferenceController
+12-02 10:47:52.224   848   902 V SettingsSearchProvider: com.android.settings.biometrics.combination.CombinedBiometricSearchIndexProvider@3e55f8a tried to add an empty non-indexable key
+12-02 10:47:52.225  2415  2415 I Finsky:background: [2] RF: onProgress request_id=124 isid=r5skBpDORlCwfI0llopvVA
+12-02 10:47:52.225  2415  2415 I Finsky:background: [2] RF: resourceStatus for request_id=124 group=com.android.vending artifact=com.android.vending.apk collectedBytes= 5334696 / 20226490
+12-02 10:47:52.225  2415  2415 I Finsky:background: [2] RF: Group=com.android.vending totalBytesDownloaded= 10352933 / 25244727 for 8 artifacts
+12-02 10:47:52.225  2415  2415 I Finsky:background: [2] Updated time lastBroadcast=2026-12-02T10:47:47.483Z current=2026-12-02T10:47:52.225Z
+12-02 10:47:52.226  2415  2415 I Finsky:background: [2] bytesCompleted/bytesTotal/ratio = 10352933 / 25244727 / 0.410103
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.face.FaceSettingsLockscreenBypassPreferenceController
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.zen.ZenModePreferenceController
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.ShowOnlyUnseenNotificationsOnLockscreenPreferenceController
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SnoozeNotificationPreferenceController
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BadgingNotificationPreferenceController
+12-02 10:47:52.228   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.PulseNotificationPreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityControlTimeoutFooterPreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.notification.ClearCallingTogglePreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.notification.ClearCallingFooterPreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsPreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsLockScreenPreferenceController
+12-02 10:47:52.237   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsRecommendationController
+12-02 10:47:52.240  2415  2658 I Finsky:background: [53] IV2: onTaskProgress com.android.vending[iid:22] [isid:r5skBpDORlCwfI0llopvVA] status:RESOURCE_FETCH_PROGRESS, size: 10352933/25244727
+12-02 10:47:52.243   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonPreferenceController
+12-02 10:47:52.243   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityShortcutPreferenceController
+12-02 10:47:52.244  5420  5569 I okhttp.OkHttpClient: --> POST http://10.0.2.2:8080/api/collections/users/auth-with-password (44-byte body)
+12-02 10:47:52.245  5420  5569 D TrafficStats: tagSocket(108) with statsTag=0xffffffff, statsUid=-1
+12-02 10:47:52.251   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.DeviceNamePreferenceController
+12-02 10:47:52.253   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BrandedAccountPreferenceController
+12-02 10:47:52.254  2415  2682 I Finsky:background: [61] IQ: Notifying installation update. [Package:com.android.vending, isid:r5skBpDORlCwfI0llopvVA] state:DOWNLOADING, status=DOWNLOADING, status_code=0, reason=su_auto_update, tsc=PT9.747S, attempt=0
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.PhoneNumberPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.warranty.WarrantyPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.imei.ImeiInfoPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BuildNumberPreferenceController
+12-02 10:47:52.256   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.CopyrightPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.LicensePreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.TermsPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.ModuleLicensesListPreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.deviceinfo.legal.SourceCodeController
+12-02 10:47:52.256   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WallpaperAttributionsPreferenceController
+12-02 10:47:52.261   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.GestureNavigationSettingsAssistController
+12-02 10:47:52.261   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.DefaultAppsPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.HibernatedAppsPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.AppBatteryUsagePreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.SpecialAppAccessPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForA11ySettingsController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ReduceBrightColorsPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.MagnificationPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.VibrationPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LiveCaptionPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.RTTSettingPreferenceController
+12-02 10:47:52.262   848  1184 D RTTSettingsCtr: init controller
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AudioDescriptionPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityHearingAidPreferenceController
+12-02 10:47:52.262   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.language.TtsPreferenceController
+12-02 10:47:52.265   381   484 D AudioFlinger: mixer(0x7bd11a1dc9a0) throttle end: throttle time(34)
+12-02 10:47:52.268   848  1184 W BaseSearchIndex: Error initial controller
+12-02 10:47:52.269   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AirplaneModePreferenceController
+12-02 10:47:52.274   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AllInOneTetherPreferenceController
+12-02 10:47:52.275   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AdaptiveConnectivityPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.vrlistener.VrListenerScreenPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datausage.UnrestrictedDataAccessPreferenceController
+12-02 10:47:52.276   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerIllustrationPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerForPowerMenuPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerForAssistantPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerSensitivityPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerFooterPreferenceController
+12-02 10:47:52.276   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessDetailPreferenceController
+12-02 10:47:52.281   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.MultiUserTopIntroPreferenceController
+12-02 10:47:52.283   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.TimeoutToDockUserPreferenceController
+12-02 10:47:52.284   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationInjectedServicesForWorkPreferenceController
+12-02 10:47:52.285   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.BatteryHeaderPreferenceController
+12-02 10:47:52.285   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batterytip.BatteryTipPreferenceController
+12-02 10:47:52.286   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingPreferenceController
+12-02 10:47:52.287   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.BatteryPercentagePreferenceController
+12-02 10:47:52.287   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptionFooterPreferenceController
+12-02 10:47:52.288   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MobileNetworkSwitchController
+12-02 10:47:52.288   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DisabledSubscriptionController
+12-02 10:47:52.288   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-02 10:47:52.288   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.SmsDefaultSubscriptionController
+12-02 10:47:52.288   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataServiceSetupPreferenceController
+12-02 10:47:52.291   856   856 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:710451169
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MobileDataPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.RoamingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataUsagePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datausage.BillingCyclePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.CarrierWifiTogglePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MmsMessagePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataDuringCallsPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gLtePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gCallingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gAdvancedCallingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.ContactDiscoveryPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.PreferredNetworkModePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.EnabledNetworkModePreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CarrierSettingsVersionPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CallingPreferenceCategoryController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.WifiCallingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.VideoCallingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.BackupCallingPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.cdma.CdmaSystemSelectPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.cdma.CdmaSubscriptionPreferenceController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NetworkPreferenceCategoryController
+12-02 10:47:52.292   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.gsm.AutoSelectPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.gsm.OpenNetworkSelectPagePreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.ApnPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CarrierPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enable2gPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NrAdvancedCallingPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DeleteSimProfilePreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DisableSimFooterPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NrDisabledInDsdsFooterPreferenceController
+12-02 10:47:52.293   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AdaptiveConnectivityTogglePreferenceController
+12-02 10:47:52.293  1159  2348 I .gms.persistent: oneway function results for code 1 on binder at 0x7c2d9c721b00 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-02 10:47:52.307   848  1184 V OnDeviceRecognitionPreferenceController: Recognition service with no settings activity: com.google.android.as/com.google.android.apps.miphone.aiai.app.AiAiSpeechRecognitionService.
+12-02 10:47:52.307   848  1184 V OnDeviceRecognitionPreferenceController: Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-02 10:47:52.307   848  1184 V OnDeviceRecognitionPreferenceController: No speech recognition services with proper `recognition-service` meta-data found in the same package as the default on-device recognizer.
+12-02 10:47:52.310  2685  2797 I RcsProvisioningWorkMana: Scheduled provisioning task with 0 seconds delay, KEEP policy, trigger is CSLIB_PHENOTYPE_UPDATE, workerId is 17ea43f4-e300-4576-846b-74e11487d81b, simId is redacted-pii:sim_id[chars:20,last3:897]
+12-02 10:47:52.313  2685  2795 I RcsProvisioningFlow: EVENT_TYPE_PROVISIONING_TASK_SCHEDULED logging skipped for redacted-pii:sim_id[chars:20,last3:897] because of NOT_ELIGIBLE_PREVIOUS_EVENT_NOT_LOGGED
+12-02 10:47:52.315   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-02 10:47:52.315  1159  2260 I HeterodyneSyncScheduler: (REDACTED) Scheduling adaptive one off task with window [%d, %d] in seconds
+12-02 10:47:52.318  1159  2274 I HeterodyneSyncScheduler: (REDACTED) Scheduling adaptive one off task with window [%d, %d] in seconds
+12-02 10:47:52.318  1296  1936 I DownloadManager: DownloadManager.completeDownload():434 Download for emoji_kitchen_data scheduled with params nzl[allowMetered=false, requireCharging=false, foreground=false, immediately=false, priority=300]
+12-02 10:47:52.319   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-02 10:47:52.319   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.language.OnDeviceRecognitionPreferenceController
+12-02 10:47:52.319  1296  1936 E MDDTaskScheduler: MDDTaskScheduler.scheduleDownload():191 work Data {charging : false, mdd_task_tag : download, network : false} scheduled
+12-02 10:47:52.319   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.language.UserDictionaryPreferenceController
+12-02 10:47:52.319   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.GameControllerPreferenceController
+12-02 10:47:52.319  1296  1416 I DelightKLPDownloader: DelightKLPDownloader.downloadKLPInternal():203 downloading KLP for en_840
+12-02 10:47:52.325   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.core.WorkPreferenceController
+12-02 10:47:52.326  1801  5494 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.326  1801  5494 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.327  1801  5494 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-02 10:47:52.327  1801  5494 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.327  1801  5494 I SyncIntentOperation: (REDACTED) Handling the intent: %s.
+12-02 10:47:52.327  2415  2415 I Finsky:background: [2] PIM: Ignore install package event for: com.android.vending, isid: r5skBpDORlCwfI0llopvVA
+12-02 10:47:52.327  1296  1493 I PerLanguageDataDownloader: PerLanguageDataDownloader.downloadDataInternal():168 downloading Data for en
+12-02 10:47:52.328  1843  1843 I Finsky  : [2] DL: Data loader session turned off due to Incremental install not requested: com.android.vending
+12-02 10:47:52.328   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.inputmethod.SpellCheckerForWorkPreferenceController
+12-02 10:47:52.328  1801  5391 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-02 10:47:52.328  1801  5391 I MlBenchmarkInstaller: (REDACTED) Intent: %s
+12-02 10:47:52.328  1801  5391 I MlBenchmarkInstaller: (REDACTED) COMMITTED Extra package name: %s
+12-02 10:47:52.329  1801  5497 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.329  1801  5391 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.329  1801  5497 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.329  1801  5497 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.329  1801  5497 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.329  1801  5391 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-02 10:47:52.329  1296  1544 I DelightKLPDownloader: DelightKLPDownloader.getBundledLmVersion():312 bundled KLP for en_840 version = 0
+12-02 10:47:52.329  1296  1544 I ManifestedDataDownloader: ManifestedDataDownloader.download():67 downloading manifest https://www.gstatic.com/android/keyboard/dictionarypack/2026032418/metadata.json-perlang/en-840.json?v=2026052101
+12-02 10:47:52.330   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.NfcAndPaymentFragmentController
+12-02 10:47:52.333   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.wfd.WifiDisplayPreferenceController
+12-02 10:47:52.335  1296  1493 I ManifestedDataDownloader: ManifestedDataDownloader.download():67 downloading manifest https://www.gstatic.com/android/keyboard/modelpack/proactiveek/embedding_gemma/2025120304/en_manifest.json
+12-02 10:47:52.336   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.nfc.AndroidBeamPreferenceController
+12-02 10:47:52.337   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.uwb.UwbPreferenceController
+12-02 10:47:52.338   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTwistPreferenceController
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: No service published for: ethernet
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:166)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$136.createService(SystemServiceRegistry.java:1809)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:1908)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:1585)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2120)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:900)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.Context.getSystemService(Context.java:4168)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at com.android.settings.TetherSettings$2.getNonIndexableKeys(TetherSettings.java:612)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at com.android.settings.search.SettingsSearchIndexablesProvider.getNonIndexableKeysFromProvider(SettingsSearchIndexablesProvider.java:284)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at com.android.settings.search.SettingsSearchIndexablesProvider.queryNonIndexableKeys(SettingsSearchIndexablesProvider.java:157)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.provider.SearchIndexablesProvider.query(SearchIndexablesProvider.java:127)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.ContentProvider.query(ContentProvider.java:1455)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.ContentProvider.query(ContentProvider.java:1551)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.ContentProvider$Transport.query(ContentProvider.java:285)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.content.ContentProviderNative.onTransact(ContentProviderNative.java:107)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-02 10:47:52.339   848   902 E SystemServiceRegistry: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.339   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSwitchPreferenceController
+12-02 10:47:52.340   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingTopIntroController
+12-02 10:47:52.340   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingSeekBarController
+12-02 10:47:52.340   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingAutoTurnOnSwitchPreferenceController
+12-02 10:47:52.341   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessPreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.screenlock.LockScreenPreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenTimeoutPreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenSaverPreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForDisplaySettingsController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DisplayWhiteBalancePreferenceController
+12-02 10:47:52.347   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.NightDisplayPreferenceController
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ColorModePreferenceController
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePreferenceController
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DeviceStateAutoRotateOverviewController
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ScreenResolutionController
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.PeakRefreshRatePreferenceController
+12-02 10:47:52.348   848   902 D RefreshRatePrefCtr: DEFAULT_REFRESH_RATE : 60.0 mPeakRefreshRate : 60.0
+12-02 10:47:52.348   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.touch.TouchSensitivityPreferenceController
+12-02 10:47:52.349   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.WorkPolicyInfoPreferenceController
+12-02 10:47:52.349   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
+12-02 10:47:52.349   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.AccessibilityUsagePreferenceController
+12-02 10:47:52.350  1159  5555 I PTCommittedOperation: Receive new configuration for com.google.android.gms.romanesco
+12-02 10:47:52.352  1159  4536 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.PrivacyHubPreferenceController
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.CameraToggleController
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.MicToggleController
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsLockScreenPreferenceController
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.EnableContentCapturePreferenceController
+12-02 10:47:52.353   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.privacy.EnableContentCaptureWithServiceSettingsPreferenceController
+12-02 10:47:52.354  1296  1936 I DownloadManager: DownloadManager.completeDownload():434 Download for __KLP_manifest_delight__en-840 scheduled with params nzl[allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0]
+12-02 10:47:52.354  1296  1936 I DownloadManager: DownloadManager.startDownload():518 start download of __KLP_manifest_delight__en-840
+12-02 10:47:52.354  1296  1936 I DownloadManager: DownloadManager.completeDownload():434 Download for __PEKB_manifest_pek_blocklist__en scheduled with params nzl[allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0]
+12-02 10:47:52.354  1296  1936 I DownloadManager: DownloadManager.startDownload():518 start download of __PEKB_manifest_pek_blocklist__en
+12-02 10:47:52.358   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.MagnificationModePreferenceController
+12-02 10:47:52.358   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.TapScreenGesturePreferenceController
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.SmsDefaultSubscriptionController
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NetworkProviderWifiCallingPreferenceController
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NetworkProviderBackupCallingPreferenceController
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.network.ConnectivityHelperCallQualityPreferenceController
+12-02 10:47:52.359   848  1184 D ch_callQuality: isDeviceSupport: falsemIsChecked: true
+12-02 10:47:52.359   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.network.ConnectivityHelperDeviceToDevicePreferenceController
+12-02 10:47:52.359   848  1184 D ch_d2d  : isDeviceSupport: falsemIsChecked: false
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.DaltonizerPreferenceController
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ColorInversionPreferenceController
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DarkUIPreferenceController
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.DisableAnimationsPreferenceController
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LargePointerIconPreferenceController
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapPowerPreferenceController
+12-02 10:47:52.360   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.360   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.premiumsms.PremiumSmsScreenPreferenceController
+12-02 10:47:52.366   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.NetworkProviderSimsCategoryController
+12-02 10:47:52.366   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.network.NetworkProviderSimsCategoryController
+12-02 10:47:52.366   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.NetworkProviderDownloadedSimsCategoryController
+12-02 10:47:52.366   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.network.NetworkProviderDownloadedSimsCategoryController
+12-02 10:47:52.369   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
+12-02 10:47:52.369   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.OneHandedEnablePreferenceController
+12-02 10:47:52.369   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.PowerButtonEndsCallPreferenceController
+12-02 10:47:52.369   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LockScreenRotationPreferenceController
+12-02 10:47:52.369   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.DeviceStateAutoRotateOverviewController
+12-02 10:47:52.371   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.SelectLongPressTimeoutPreferenceController
+12-02 10:47:52.372   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityTimeoutPreferenceController
+12-02 10:47:52.373   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AutoclickPreferenceController
+12-02 10:47:52.373   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.RemoteVolumeGroupController
+12-02 10:47:52.374   848  1184 W LocalMediaManager: BluetoothAdapter is null or muting expected device not exist
+12-02 10:47:52.374   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaOutputPreferenceController
+12-02 10:47:52.374   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.CallVolumePreferenceController
+12-02 10:47:52.374   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.HandsFreeProfileOutputPreferenceController
+12-02 10:47:52.375   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.zen.ZenModePreferenceController
+12-02 10:47:52.375   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SpatialAudioParentPreferenceController
+12-02 10:47:52.376   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsParentPreferenceController
+12-02 10:47:52.376   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.VibrationPreferenceController
+12-02 10:47:52.376   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PreventRingingParentPreferenceController
+12-02 10:47:52.376   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.notification.ClearCallingPreferenceController
+12-02 10:47:52.376   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.WorkSoundsPreferenceController
+12-02 10:47:52.376   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotateSwitchBarController
+12-02 10:47:52.382   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoRotatePreferenceController
+12-02 10:47:52.382   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotatePermissionController
+12-02 10:47:52.383   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateCameraStateController
+12-02 10:47:52.383   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateBatterySaverController
+12-02 10:47:52.383   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.SmartAutoRotateController
+12-02 10:47:52.384   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.AssistGestureSettingsPreferenceController
+12-02 10:47:52.384   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SwipeToNotificationPreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapPowerPreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTwistPreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.SystemNavigationPreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.OneHandedEnablePreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.TapScreenGesturePreferenceController
+12-02 10:47:52.385   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapScreenPreferenceController
+12-02 10:47:52.386   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PickupGesturePreferenceController
+12-02 10:47:52.386   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PowerMenuPreferenceController
+12-02 10:47:52.386   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PreventRingingParentPreferenceController
+12-02 10:47:52.386   848   902 D AssistGesture: mAssistOnly:false, isSupported:false, isSensorAvailable:false
+12-02 10:47:52.386   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.SwipeToNotificationPreferenceController@eafe30a
+12-02 10:47:52.386   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.DoubleTwistPreferenceController@bcce77b
+12-02 10:47:52.386   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.NetworkMobileProviderController
+12-02 10:47:52.387   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-02 10:47:52.387   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-02 10:47:52.387   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.RingVibrationTogglePreferenceController
+12-02 10:47:52.387   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.TapScreenGesturePreferenceController@ffd05f1
+12-02 10:47:52.387   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.DoubleTapScreenPreferenceController@ff125d6
+12-02 10:47:52.387   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.gestures.PickupGesturePreferenceController@cb88057
+12-02 10:47:52.387  1485  5570 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.projection.gearhead
+12-02 10:47:52.388   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.ConversationListSummaryPreferenceController
+12-02 10:47:52.388   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BubbleSummaryNotificationPreferenceController
+12-02 10:47:52.388   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessController
+12-02 10:47:52.388   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.RedactNotificationPreferenceController
+12-02 10:47:52.388   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.RingVibrationTogglePreferenceController
+12-02 10:47:52.388   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.VibrationRampingRingerTogglePreferenceController
+12-02 10:47:52.388   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.VibrationRampingRingerTogglePreferenceController
+12-02 10:47:52.389   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.NotificationVibrationTogglePreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.RedactNotificationPreferenceController
+12-02 10:47:52.389   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.NotificationVibrationTogglePreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.face.FaceSettingsLockscreenBypassPreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.zen.ZenModePreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.ShowOnlyUnseenNotificationsOnLockscreenPreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.SnoozeNotificationPreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.BadgingNotificationPreferenceController
+12-02 10:47:52.389   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.notification.PulseNotificationPreferenceController
+12-02 10:47:52.389   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AlarmVibrationTogglePreferenceController
+12-02 10:47:52.390   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.AlarmVibrationTogglePreferenceController
+12-02 10:47:52.390   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.HapticFeedbackTogglePreferenceController
+12-02 10:47:52.390   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.HapticFeedbackTogglePreferenceController
+12-02 10:47:52.390   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.MediaVibrationTogglePreferenceController
+12-02 10:47:52.390   848  1184 W PrefCtrlListHelper: Cannot instantiate controller from reflection: com.android.settings.accessibility.MediaVibrationTogglePreferenceController
+12-02 10:47:52.390  1485  1485 I PhenotypeBackgroundRecv: Skipping com.google.android.projection.gearhead which doesn't use ProcessStable flags.
+12-02 10:47:52.390  1335  2176 I ZipfileLPSourceImpl: LanguagePack downloaded for LanguagePackDescriptor{locale=en_US, version=3008, installType=ZIPFILE_DOWNLOAD, applicationDomains=[1, 2, 3, 4, 5, 6, 7], featuresForDomains={1=[3, 4, 9, 10], 2=[3, 4, 5, 6, 9, 10], 3=[3, 4, 9, 10], 4=[3, 4, 5, 6, 9, 10], 5=[3, 4, 9, 10], 6=[3, 4, 5, 6, 9, 10], 7=[3, 4, 5, 6, 9, 10]}, sizeBytes=44265000, zipfileParams=Optional.of(ZipfileParams{downloadUrl=https://dl.google.com/android/voice/soda/en-US/v3008/soda-en-US-v3008.zip, hashValueSha1=6CCB8D1E7B61FA240E0200679B9C1D5876F5386C}), systemPartitionParams=Optional.absent()}
+12-02 10:47:52.390  1335  2176 I LanguagePackMaintenance: Background LanguagePack updates finished successfully
+12-02 10:47:52.391  1335  2176 I FakeAppFlowTransport: (TEST) Generic AppFlow event: # oss@37ef87c
+12-02 10:47:52.393  1159  5379 I AppDoctorConfigChanged: Refreshing configuration on flag commit.
+12-02 10:47:52.398   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.biometrics.face.FaceSettingsLockscreenBypassPreferenceController@dcb102d
+12-02 10:47:52.399   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityControlTimeoutFooterPreferenceController
+12-02 10:47:52.402   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.notification.ClearCallingTogglePreferenceController
+12-02 10:47:52.402   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.notification.ClearCallingFooterPreferenceController
+12-02 10:47:52.402   848   902 V SettingsSearchProvider: com.android.settings.search.BaseSearchIndexProvider@fee987c tried to add an empty non-indexable key
+12-02 10:47:52.404   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsPreferenceController
+12-02 10:47:52.404   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsLockScreenPreferenceController
+12-02 10:47:52.404   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.sound.MediaControlsRecommendationController
+12-02 10:47:52.405   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.enterprise.ManageDeviceAdminPreferenceController
+12-02 10:47:52.405   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.enterprise.EnterprisePrivacyPreferenceController
+12-02 10:47:52.410  1485  5570 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.projection.gearhead
+12-02 10:47:52.410   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.enterprise.FinancedPrivacyPreferenceController
+12-02 10:47:52.410   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.SimLockPreferenceController
+12-02 10:47:52.411   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.EncryptionStatusPreferenceController
+12-02 10:47:52.411   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.trustagent.ManageTrustAgentsPreferenceController
+12-02 10:47:52.411   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.ScreenPinningPreferenceController
+12-02 10:47:52.411   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.ConfirmSimDeletionPreferenceController
+12-02 10:47:52.411   848  4738 D SlicesIndexer: Slices already indexed - returning.
+12-02 10:47:52.411   848  4738 D SettingsSliceProvider: Allowlisting 5 uris to 3 pkgs.
+12-02 10:47:52.412   848   902 V SettingsSearchProvider: com.android.settings.development.transcode.TranscodeSettingsFragment$1@f729167 tried to add an empty non-indexable key
+12-02 10:47:52.412   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityButtonPreferenceController
+12-02 10:47:52.412   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityShortcutPreferenceController
+12-02 10:47:52.415   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.DeviceNamePreferenceController
+12-02 10:47:52.415   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BrandedAccountPreferenceController
+12-02 10:47:52.416   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.PhoneNumberPreferenceController
+12-02 10:47:52.416   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.warranty.WarrantyPreferenceController
+12-02 10:47:52.417   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.HardwareInfoPreferenceController
+12-02 10:47:52.417   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.imei.ImeiInfoPreferenceController
+12-02 10:47:52.417   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionPreferenceController
+12-02 10:47:52.417   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.BuildNumberPreferenceController
+12-02 10:47:52.421   848   902 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.423  5420  5569 I okhttp.OkHttpClient: <-- 200 OK http://10.0.2.2:8080/api/collections/users/auth-with-password (179ms, 516-byte body)
+12-02 10:47:52.425   848   902 V SettingsSearchProvider: com.google.android.settings.aware.AwareSettings$1@17c8ab9 tried to add an empty non-indexable key
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.CopyrightPreferenceController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.LicensePreferenceController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.TermsPreferenceController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.ModuleLicensesListPreferenceController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WebViewLicensePreferenceController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.deviceinfo.legal.SourceCodeController
+12-02 10:47:52.425   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.legal.WallpaperAttributionsPreferenceController
+12-02 10:47:52.435  1801  2335 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.435  1801  2335 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.435  1801  2335 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.435  1801  5497 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-02 10:47:52.435  1801  2335 I SyncIntentOperation: (REDACTED) Handling the intent: %s.
+12-02 10:47:52.436  1801  5378 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-02 10:47:52.436  1801  2335 I MlBenchmarkInstaller: (REDACTED) Intent: %s
+12-02 10:47:52.436  1801  2335 I MlBenchmarkInstaller: (REDACTED) COMMITTED Extra package name: %s
+12-02 10:47:52.436  1801  2335 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.437  1801  5492 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.437  1801  5492 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-02 10:47:52.438  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.438  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.438  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.459   503  1478 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-02 10:47:52.459   503  1478 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+12-02 10:47:52.459   503  1478 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+12-02 10:47:52.459   503  1478 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+12-02 10:47:52.459   503  1478 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+12-02 10:47:52.459   503  1478 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+12-02 10:47:52.459   503  1478 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-02 10:47:52.459   503  1478 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.473   503  2358 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-02 10:47:52.473   503  2358 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+12-02 10:47:52.473   503  2358 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+12-02 10:47:52.473   503  2358 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+12-02 10:47:52.473   503  2358 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+12-02 10:47:52.473   503  2358 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+12-02 10:47:52.473   503  2358 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-02 10:47:52.473   503  2358 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.476   503  1478 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-02 10:47:52.476   503  1478 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+12-02 10:47:52.476   503  1478 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+12-02 10:47:52.476   503  1478 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+12-02 10:47:52.476   503  1478 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+12-02 10:47:52.476   503  1478 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+12-02 10:47:52.476   503  1478 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-02 10:47:52.476   503  1478 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.482  5420  5420 D Practice21: Авторизация успешна: Соколов Александр (sokolov07sasa04@gmail.com)
+12-02 10:47:52.486   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.StorageSelectionPreferenceController
+12-02 10:47:52.486   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.StorageUsageProgressBarPreferenceController
+12-02 10:47:52.486   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.AutomaticStorageManagementSwitchPreferenceController
+12-02 10:47:52.486   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.storage.ManageStoragePreferenceController
+12-02 10:47:52.487   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.GestureNavigationSettingsAssistController
+12-02 10:47:52.488   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.DefaultAppsPreferenceController
+12-02 10:47:52.489   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.HibernatedAppsPreferenceController
+12-02 10:47:52.489   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.AppBatteryUsagePreferenceController
+12-02 10:47:52.489   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.SpecialAppAccessPreferenceController
+12-02 10:47:52.489  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: PAUSED
+12-02 10:47:52.489   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.applications.AppsPreferenceController@2f66cc5
+12-02 10:47:52.489  5420  5420 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=com.example.practice21.LoginActivity@254dc04
+12-02 10:47:52.490   848  1184 D FaceSettings: FaceManager is null
+12-02 10:47:52.490   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.TextReadingFragmentForA11ySettingsController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ReduceBrightColorsPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.MagnificationPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.VibrationPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.LiveCaptionPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptioningPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.RTTSettingPreferenceController
+12-02 10:47:52.491   848   902 D RTTSettingsCtr: init controller
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AudioDescriptionPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.AccessibilityHearingAidPreferenceController
+12-02 10:47:52.491   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.language.TtsPreferenceController
+12-02 10:47:52.491   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.wifi.CellularFallbackPreferenceController
+12-02 10:47:52.491   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessPreferenceController
+12-02 10:47:52.492  1159  1173 I .gms.persistent: Background young concurrent copying GC freed 179054(8975KB) AllocSpace objects, 6(300KB) LOS objects, 8% free, 51MB/55MB, paused 5.872ms,14us total 197.242ms
+12-02 10:47:52.493   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.RecentLocationAccessSeeAllButtonPreferenceController
+12-02 10:47:52.494   848   902 D RTTSettingsCtr: isRttSettingSupported [start]
+12-02 10:47:52.495   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationForWorkPreferenceController
+12-02 10:47:52.495   503   688 W Binder  : Caught a RuntimeException from the binder stub implementation.
+12-02 10:47:52.495   503   688 W Binder  : java.lang.ArrayIndexOutOfBoundsException: Array index out of range: 0
+12-02 10:47:52.495   503   688 W Binder  : 	at android.util.ArraySet.valueAt(ArraySet.java:422)
+12-02 10:47:52.495   503   688 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.updateContentCaptureOptions(ContentCapturePerUserService.java:733)
+12-02 10:47:52.495   503   688 W Binder  : 	at com.android.server.contentcapture.ContentCapturePerUserService$ContentCaptureServiceRemoteCallback.setContentCaptureWhitelist(ContentCapturePerUserService.java:646)
+12-02 10:47:52.495   503   688 W Binder  : 	at android.service.contentcapture.IContentCaptureServiceCallback$Stub.onTransact(IContentCaptureServiceCallback.java:115)
+12-02 10:47:52.495   503   688 W Binder  : 	at android.os.Binder.execTransactInternal(Binder.java:1285)
+12-02 10:47:52.495   503   688 W Binder  : 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.496   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.AppLocationPermissionPreferenceController
+12-02 10:47:52.496   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesPreferenceController
+12-02 10:47:52.496   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationSettingsFooterPreferenceController
+12-02 10:47:52.500   848   902 D TelecomUtil: Failed to find SubscriptionInfo for phoneAccountHandle
+12-02 10:47:52.500   848   902 D RTTSettingsCtr: subscription id for the device: -1
+12-02 10:47:52.501  4237  4237 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.pixelmigrate which doesn't use ProcessStable flags.
+12-02 10:47:52.503  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.QuotesActivity@8a54092 in: PRE_ON_CREATE
+12-02 10:47:52.503  5420  5420 V ActivityScenario: Activity lifecycle changed event received but ignored because the intent does not match. startActivityIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.practice21/.LoginActivity }, activity.getIntent()=Intent { cmp=com.example.practice21/.QuotesActivity }, activity=com.example.practice21.QuotesActivity@8a54092
+12-02 10:47:52.505   848   902 D RTTSettingsCtr: rtt calling supported by telecom:: false
+12-02 10:47:52.506   848   902 D RTTSettingsCtr: isRttSettingSupported [Not support]
+12-02 10:47:52.507  1159  5573 I FA-SVC  : App measurement initialized, version: 261332
+12-02 10:47:52.508   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.AdaptiveChargingPreferenceController
+12-02 10:47:52.514   848  1184 V WifiManager: registerSoftApCallback: callback=com.android.settings.wifi.tether.WifiTetherSecurityPreferenceController@8b26f7d, executor=android.os.HandlerExecutor@bb7fb92
+12-02 10:47:52.518   848  4738 V WifiManager: SoftApCallbackProxy on mode 1, send InfoChanged, newInfo: SoftApInfo{bandwidth= 0, frequency= 0, wifiStandard= 0, mApInstanceIdentifier= null, mIdleShutdownTimeoutMillis= 0}
+12-02 10:47:52.519   848  4738 V WifiManager: SoftApCallbackProxy on mode 1, send InfoChanged, changedInfoList: []
+12-02 10:47:52.519   848  4738 V WifiManager: SoftApCallbackProxy on mode 1, send onConnectedClientsChanged(clients): []
+12-02 10:47:52.519   848   848 I wifi_tether_security: WPA3 SAE is not supported on this device
+12-02 10:47:52.519   848   848 V WifiManager: unregisterSoftApCallback: callback=com.android.settings.wifi.tether.WifiTetherSecurityPreferenceController@8b26f7d
+12-02 10:47:52.522  1159  1234 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:52.524  1159  1230 I AppDoctorManager: Updating appdoctor Uri Permissions. [CONTEXT service_id=256 ]
+12-02 10:47:52.530   848  1184 D WifiTetherMaximizeCompatibilityPref: getBand:1
+12-02 10:47:52.530  1159  1159 D CompatibilityChangeReporter: Compat change id reported: 119147584; UID 10120; state: ENABLED
+12-02 10:47:52.533  1159  1234 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:52.535   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeActivationPreferenceController
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.TwilightLocationPreferenceController
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeScheduleSelectorController
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.darkmode.DarkModeCustomBedtimePreferenceController
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.EncryptionStatusPreferenceController
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.CredentialManagementAppPreferenceController
+12-02 10:47:52.536   848  1184 W PrefCtrlListHelper: encryption_and_credentials_encryption_status already has a controller
+12-02 10:47:52.536   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptionFooterPreferenceController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.enterprise.ManageDeviceAdminPreferenceController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.SystemAlertWindowPreferenceController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.zenaccess.ZenAccessController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.pictureinpicture.PictureInPictureController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.premiumsms.PremiumSmsController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.DataSaverController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.vrlistener.EnabledVrListenersController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.MoreSpecialAccessPreferenceController
+12-02 10:47:52.537   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationInjectedServicesPreferenceController
+12-02 10:47:52.538  5420  5577 I okhttp.OkHttpClient: --> GET http://10.0.2.2:8080/api/collections/quotes/records?page=1&perPage=30
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesWifiScanningPreferenceController
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationServicesBluetoothScanningPreferenceController
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamMainSwitchPreferenceController
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamComplicationPreferenceController
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.dream.DreamHomeControlsPreferenceController
+12-02 10:47:52.538   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batterysaver.BatterySaverButtonPreferenceController
+12-02 10:47:52.538  5420  5577 D TrafficStats: tagSocket(117) with statsTag=0xffffffff, statsUid=-1
+12-02 10:47:52.538   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batterysaver.BatterySaverStickyPreferenceController
+12-02 10:47:52.538  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.QuotesActivity@8a54092 in: CREATED
+12-02 10:47:52.538  5420  5420 V ActivityScenario: Activity lifecycle changed event received but ignored because the intent does not match. startActivityIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.practice21/.LoginActivity }, activity.getIntent()=Intent { cmp=com.example.practice21/.QuotesActivity }, activity=com.example.practice21.QuotesActivity@8a54092
+12-02 10:47:52.539  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.QuotesActivity@8a54092 in: STARTED
+12-02 10:47:52.539  5420  5420 V ActivityScenario: Activity lifecycle changed event received but ignored because the intent does not match. startActivityIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.practice21/.LoginActivity }, activity.getIntent()=Intent { cmp=com.example.practice21/.QuotesActivity }, activity=com.example.practice21.QuotesActivity@8a54092
+12-02 10:47:52.539   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.deviceadmin.DeviceAdminListPreferenceController
+12-02 10:47:52.540   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.widget.VideoPreferenceController
+12-02 10:47:52.540   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapScreenPreferenceController
+12-02 10:47:52.540   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.EraseEuiccDataController
+12-02 10:47:52.540  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.QuotesActivity@8a54092 in: RESUMED
+12-02 10:47:52.540  5420  5420 V ActivityScenario: Activity lifecycle changed event received but ignored because the intent does not match. startActivityIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=com.example.practice21/.LoginActivity }, activity.getIntent()=Intent { cmp=com.example.practice21/.QuotesActivity }, activity=com.example.practice21.QuotesActivity@8a54092
+12-02 10:47:52.542   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptionAppearancePreferenceController
+12-02 10:47:52.543  5420  5475 W Parcel  : Expecting binder but got null!
+12-02 10:47:52.545   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptionFooterPreferenceController
+12-02 10:47:52.546   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.DeviceModelPreferenceController
+12-02 10:47:52.546   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.SerialNumberPreferenceController
+12-02 10:47:52.546   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.hardwareinfo.HardwareRevisionPreferenceController
+12-02 10:47:52.548  1159  5379 I PTCommittedOperation: Receive new configuration for com.google.android.gms.reachability
+12-02 10:47:52.549   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.biometrics.face.FaceSettingsLockscreenBypassPreferenceController
+12-02 10:47:52.550   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.AddUserWhenLockedPreferenceController
+12-02 10:47:52.551  1159  5379 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.554   848   902 W BaseSearchIndex: Error initial controller
+12-02 10:47:52.554   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AirplaneModePreferenceController
+12-02 10:47:52.555   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AllInOneTetherPreferenceController
+12-02 10:47:52.557   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.AdaptiveConnectivityPreferenceController
+12-02 10:47:52.559   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.autofill.PasswordsPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.WalletPrivacyPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ControlsPrivacyPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.ControlsTrivialPrivacyPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.CustomizableLockScreenQuickAffordancesPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.LockscreenClockPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.display.LockscreenWeatherPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AmbientDisplayWhenToShowPreferenceController
+12-02 10:47:52.560   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AmbientDisplayAlwaysOnPreferenceController
+12-02 10:47:52.561   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.TapScreenGesturePreferenceController
+12-02 10:47:52.561   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.DoubleTapScreenPreferenceController
+12-02 10:47:52.561   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.PickupGesturePreferenceController
+12-02 10:47:52.561   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AmbientDisplayNotificationsPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.vrlistener.VrListenerScreenPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datausage.UnrestrictedDataAccessPreferenceController
+12-02 10:47:52.566   848   902 W SettingsPrefController: Skipping updateNonIndexableKeys, key already in list. com.android.settings.datausage.UnrestrictedDataAccessPreferenceController@7a9b559
+12-02 10:47:52.566   848   902 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.566   848   902 V SettingsSearchProvider: com.google.android.settings.aware.WakeScreenGestureSettings$1@4b7d27 tried to add an empty non-indexable key
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerIllustrationPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerForPowerMenuPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerForAssistantPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerSensitivityPreferenceController
+12-02 10:47:52.566   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.gestures.LongPressPowerFooterPreferenceController
+12-02 10:47:52.567   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.AutoBrightnessDetailPreferenceController
+12-02 10:47:52.568   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.security.SecurityAdvancedSettingsController
+12-02 10:47:52.569   848  1184 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-02 10:47:52.569   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.FirmwareVersionDetailPreferenceController
+12-02 10:47:52.570   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.SecurityPatchLevelPreferenceController
+12-02 10:47:52.570   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.MainlineModuleVersionPreferenceController
+12-02 10:47:52.573   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.BasebandVersionPreferenceController
+12-02 10:47:52.573   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.KernelVersionPreferenceController
+12-02 10:47:52.573   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.deviceinfo.firmwareversion.SimpleBuildNumberPreferenceController
+12-02 10:47:52.574   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.notificationaccess.NotificationAccessScreenPreferenceController
+12-02 10:47:52.574   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.DataSaverController
+12-02 10:47:52.574   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
+12-02 10:47:52.574   848  1184 W PrefCtrlListHelper: Controller requires key but it's not defined in xml: com.android.settings.applications.specialaccess.interactacrossprofiles.InteractAcrossProfilesController
+12-02 10:47:52.576   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.language.LanguageAndInputPreferenceController
+12-02 10:47:52.576   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datetime.DateTimePreferenceController
+12-02 10:47:52.576   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.aware.AwareSettingsPreferenceController
+12-02 10:47:52.579  1801  1801 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.credential.manager.service.operations.checkup.OnDeviceCheckupTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.579  1801  1801 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.operations.checkup.OnDeviceCheckupTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.580   503   521 I ActivityTaskManager: Displayed com.example.practice21/.QuotesActivity: +97ms
+12-02 10:47:52.583   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.system.ResetPreferenceController
+12-02 10:47:52.584   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickCustomSeekbarController
+12-02 10:47:52.585   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.ToggleAutoclickFooterPreferenceController
+12-02 10:47:52.585   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.bluetooth.BluetoothDeviceRenamePreferenceController
+12-02 10:47:52.585   848  1184 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.connecteddevice.AddDevicePreferenceController
+12-02 10:47:52.586   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.MultiUserTopIntroPreferenceController
+12-02 10:47:52.589   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.users.TimeoutToDockUserPreferenceController
+12-02 10:47:52.591  1159  2260 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:52.591   503  2102 W Parcel  : Expecting binder but got null!
+12-02 10:47:52.592   503  2102 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-02 10:47:52.592  5420  5420 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131099714/com.example.practice21:id/quotesRecyclerView>
+12-02 10:47:52.596   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.location.LocationInjectedServicesForWorkPreferenceController
+12-02 10:47:52.600   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.BatteryHeaderPreferenceController
+12-02 10:47:52.600   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.fuelgauge.batterytip.BatteryTipPreferenceController
+12-02 10:47:52.600   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.google.android.settings.fuelgauge.reversecharging.ReverseChargingPreferenceController
+12-02 10:47:52.603   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.display.BatteryPercentagePreferenceController
+12-02 10:47:52.606  1335  1386 I AiAiEcho: Settings cha with uri: content://settings/secure/accessibility_enabled
+12-02 10:47:52.609  5420  5420 D DeviceCapture: Found 2 global views to redraw
+12-02 10:47:52.611   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.accessibility.CaptionFooterPreferenceController
+12-02 10:47:52.613  1335  2229 I AiAiEcho: Predicting[0]: 
+12-02 10:47:52.613  1335  2229 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MobileNetworkSwitchController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DisabledSubscriptionController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.SmsDefaultSubscriptionController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataServiceSetupPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MobileDataPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.RoamingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataUsagePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.datausage.BillingCyclePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.CarrierWifiTogglePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.MmsMessagePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DataDuringCallsPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gLtePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gCallingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enhanced4gAdvancedCallingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.ContactDiscoveryPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.PreferredNetworkModePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.EnabledNetworkModePreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CarrierSettingsVersionPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CallingPreferenceCategoryController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.WifiCallingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.VideoCallingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.BackupCallingPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.cdma.CdmaSystemSelectPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.cdma.CdmaSubscriptionPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NetworkPreferenceCategoryController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.gsm.AutoSelectPreferenceController
+12-02 10:47:52.614   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.gsm.OpenNetworkSelectPagePreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.ApnPreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.CarrierPreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.Enable2gPreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NrAdvancedCallingPreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DeleteSimProfilePreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.DisableSimFooterPreferenceController
+12-02 10:47:52.616   848   902 D PrefCtrlListHelper: Could not find Context-only controller for pref: com.android.settings.network.telephony.NrDisabledInDsdsFooterPreferenceController
+12-02 10:47:52.619  1335  2229 I AiAiEcho: Predicting[0]: 
+12-02 10:47:52.619  1335  2229 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-02 10:47:52.621  1335  2229 I AiAiEcho: Predicting[0]: 
+12-02 10:47:52.621  1335  2229 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-02 10:47:52.624  1801  1801 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.inappreach.service.rps.FetchAccountMessagesTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.624  1801  1801 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.inappreach.service.rps.FetchAccountMessagesTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.627  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-02 10:47:52.628  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-02 10:47:52.629  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+12-02 10:47:52.629  1159  1234 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:52.630  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-02 10:47:52.633  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-02 10:47:52.634  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+12-02 10:47:52.635  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0
+12-02 10:47:52.635  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0
+12-02 10:47:52.635  1335  2229 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface media_data_manager with targets# 0
+12-02 10:47:52.646  1801  5392 W ChimeraUtils: Module com.google.android.gms.credential_manager missing resource null(0)
+12-02 10:47:52.647   848  1184 I SettingsSearchProvider: Skip indexing category: com.android.settings.category.ia.development
+12-02 10:47:52.650   697   697 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-02 10:47:52.650   697   697 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-02 10:47:52.650   697   697 D SsMediaDataProvider: Forwarding Smartspace updates []
+12-02 10:47:52.655  1296  1296 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-02 10:47:52.659  1296  1296 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-02 10:47:52.660  1296  1296 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.example.practice21, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-02 10:47:52.660  1296  1296 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-02 10:47:52.664  1296  1296 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-02 10:47:52.669  5420  5420 I forceRedraw: FrameCommitCallback complete
+12-02 10:47:52.674  5420  5577 I okhttp.OkHttpClient: <-- 200 OK http://10.0.2.2:8080/api/collections/quotes/records?page=1&perPage=30 (135ms, 7493-byte body)
+12-02 10:47:52.677  1801  1801 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 10:47:52.677  1801  1801 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.credential.manager.service.zeroparty.checkup.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-02 10:47:52.678  4237  4237 I PhenotypeBackgroundRecv: Skipping com.google.android.euicc#com.google.android.apps.restore which doesn't use ProcessStable flags.
+12-02 10:47:52.679   503  2102 W Parcel  : Expecting binder but got null!
+12-02 10:47:52.679  5420  5420 D Practice21: Получено цитат: 25 из 25
+12-02 10:47:52.682   503  2357 D ConnectivityService: requestNetwork for uid/pid:10137/1296 activeRequest: null callbackRequest: 216 [NetworkRequest [ REQUEST id=217, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-02 10:47:52.683   503   635 D ConnectivityService: NetReassign [217 : null → 100] [c 0] [a 1] [i 0]
+12-02 10:47:52.683   503   628 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=217, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-02 10:47:52.683   503   628 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=217, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-02 10:47:52.683   503   628 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=217, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-02 10:47:52.683   503   628 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=217, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.inputmethod.latin UnderlyingNetworks: Null] ]
+12-02 10:47:52.684   503  2102 E OpenGLRenderer: Unable to match the desired swap behavior.
+12-02 10:47:52.688  1159  5500 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:52.694  1801  5378 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.694  1801  5378 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.696  1801  5378 I AutofillFlagChangeInten: onHandleIntent() [CONTEXT service_id=177 ]
+12-02 10:47:52.696  1801  4561 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.697  1159  5500 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:52.697  1801  5378 I SyncIntentOperation: (REDACTED) Handling the intent: %s.
+12-02 10:47:52.699  1801  4561 I MdiSyncModule: flag handling is skipping irrelevant intent.
+12-02 10:47:52.699  1801  4561 I MlBenchmarkInstaller: (REDACTED) Intent: %s
+12-02 10:47:52.699  1801  4561 I MlBenchmarkInstaller: (REDACTED) COMMITTED Extra package name: %s
+12-02 10:47:52.700   848  1184 I SettingsSearchProvider: Skip indexing category: com.android.settings.category.ia.homepage
+12-02 10:47:52.701  1159  5379 I PTCommittedOperation: Receive new configuration for com.google.android.gms.tapandpay
+12-02 10:47:52.702  1159  5562 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.703  1296  1296 I MDDTaskScheduler: MDDTaskScheduler$Worker.startWorkInner():53 work mdd_download_work started
+12-02 10:47:52.703  1296  1296 I DownloadManager: DownloadManager.startDownload():518 start download of emoji_kitchen_data
+12-02 10:47:52.706  1801  5378 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.709  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.709  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.711  4658  4658 I PhenotypeBackgroundRecv: Skipping com.google.android.partnersetup which doesn't use ProcessStable flags.
+12-02 10:47:52.713  1801  5378 I GmsSyncPolicyEngine: (REDACTED) Periodic sync %d disabled by policy, cancelled.
+12-02 10:47:52.713  1801  5378 I LocationHistory: (REDACTED) [IntentOperation] Handling action %s
+12-02 10:47:52.715  1801  5492 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-02 10:47:52.721  4658  4658 I PhenotypeBackgroundRecv: Skipping com.google.android.partnersetup.staging which doesn't use ProcessStable flags.
+12-02 10:47:52.730  1801  1801 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.inappreach.service.rps.FetchAccountMessagesTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.731  4658  4658 I PhenotypeBackgroundRecv: Skipping com.google.android.partnersetup#com.google.android.partnersetup which doesn't use ProcessStable flags.
+12-02 10:47:52.736  1801  1801 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.credential.manager.service.operations.checkup.OnDeviceCheckupTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-02 10:47:52.740  1159  1159 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.gmscompliance.sync.BackgroundSyncGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-02 10:47:52.740  1159  1159 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.gmscompliance.sync.BackgroundSyncGmsTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-02 10:47:52.746  5420  5428 I mple.practice21: Compiler allocated 4160KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-02 10:47:52.794  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: STOPPED
+12-02 10:47:52.794  5420  5420 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=com.example.practice21.LoginActivity@254dc04
+12-02 10:47:52.797  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.LoginActivity@254dc04 in: DESTROYED
+12-02 10:47:52.797  5420  5420 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: [46] Failed to schedule LogFlushJob
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: Caused by: android.os.RemoteException: Remote stack trace:
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.enforceValidJobRequest(JobSchedulerService.java:3018)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at com.android.server.job.JobSchedulerService$JobSchedulerStub.schedule(JobSchedulerService.java:3073)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub.onTransact(IJobScheduler.java:153)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Binder.execTransactInternal(Binder.java:1280)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 	at android.os.Binder.execTransact(Binder.java:1244)
+12-02 10:47:52.798  5139  5178 E Finsky:instant_app_inst: 
+12-02 10:47:52.801   503  2236 W InputManager-JNI: Input channel object 'daf1c1f com.example.practice21/com.example.practice21.LoginActivity (client)' was disposed without first being removed with the input manager!
+12-02 10:47:52.805  5420  5420 I forceRedraw: FrameCommitCallback complete
+12-02 10:47:52.808   386  1189 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=2000 => granted (218 us)
+12-02 10:47:52.810  1159  5500 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:52.810   386  1189 W ServiceManager: Permission failure: android.permission.CAPTURE_BLACKOUT_CONTENT from uid=2000 pid=5394
+12-02 10:47:52.810   386  1189 D PermissionCache: checking android.permission.CAPTURE_BLACKOUT_CONTENT for uid=2000 => denied (294 us)
+12-02 10:47:52.814   151   151 I hwservicemanager: getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+12-02 10:47:52.815  5394  5418 I Gralloc4: mapper 4.x is not supported
+12-02 10:47:52.823  1159  5457 W PhBaseOp: Phenotype API error. Event: # iwzm@b96d0102, EventCode: COMMIT_CONFIG [CONTEXT service_id=51 ]
+12-02 10:47:52.823  1159  5457 W PhBaseOp: ewuv: 29547: Stale snapshot for com.google.android.gms.droidguardclient#com.google.android.gms(new configuration available)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at ewwt.d(:com.google.android.gms@261332032@26.13.32 (190800-895912391):374)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at ewwt.b(:com.google.android.gms@261332032@26.13.32 (190800-895912391):44)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at ewws.i(:com.google.android.gms@261332032@26.13.32 (190800-895912391):3)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at ewwo.h(:com.google.android.gms@261332032@26.13.32 (190800-895912391):31)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at ewwo.f(:com.google.android.gms@261332032@26.13.32 (190800-895912391):13)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at curz.fD(:com.google.android.gms@261332032@26.13.32 (190800-895912391):1)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at cusk.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):118)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at gxok.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):19)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at biqd.c(:com.google.android.gms@261332032@26.13.32 (190800-895912391):50)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at biqd.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):92)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at bivu.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):8)
+12-02 10:47:52.823  1159  5457 W PhBaseOp: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29547 [CONTEXT service_id=51 ]
+12-02 10:47:52.823  1159  5457 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.droidguardclient#com.google.android.gms(new configuration available), resolution=null}]
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at ewwo.h(:com.google.android.gms@261332032@26.13.32 (190800-895912391):61)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at ewwo.f(:com.google.android.gms@261332032@26.13.32 (190800-895912391):13)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at curz.fD(:com.google.android.gms@261332032@26.13.32 (190800-895912391):1)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at cusk.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):118)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at gxok.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):19)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at biqd.c(:com.google.android.gms@261332032@26.13.32 (190800-895912391):50)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at biqd.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):92)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at bivu.run(:com.google.android.gms@261332032@26.13.32 (190800-895912391):8)
+12-02 10:47:52.823  1159  5457 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.828  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.auth_account_client#com.android.vending
+12-02 10:47:52.831  1159  5500 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: [41] Failed to schedule LogFlushJob
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.832  5139  5173 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.835  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.android.vending
+12-02 10:47:52.838  5394  5418 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: [46] Failed to schedule LogFlushJob
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.840  5139  5178 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.842  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.performance.primes#com.android.vending
+12-02 10:47:52.843  5394  5594 D libEGL  : loaded /vendor/lib64/egl/libEGL_emulation.so
+12-02 10:47:52.844  5394  5594 D libEGL  : loaded /vendor/lib64/egl/libGLESv1_CM_emulation.so
+12-02 10:47:52.845  5394  5594 D libEGL  : loaded /vendor/lib64/egl/libGLESv2_emulation.so
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: [41] Failed to schedule LogFlushJob
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.852  5139  5173 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.852  1159  1159 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.telemetry.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-02 10:47:52.859  5394  5594 D HostConnection: HostComposition ext ANDROID_EMU_CHECKSUM_HELPER_v1 ANDROID_EMU_native_sync_v2 ANDROID_EMU_dma_v1 ANDROID_EMU_direct_mem ANDROID_EMU_host_composition_v1 ANDROID_EMU_host_composition_v2 ANDROID_EMU_vulkan ANDROID_EMU_deferred_vulkan_commands ANDROID_EMU_vulkan_null_optional_strings ANDROID_EMU_vulkan_create_resources_with_requirements ANDROID_EMU_YUV_Cache ANDROID_EMU_vulkan_ignored_handles ANDROID_EMU_has_shared_slots_host_memory_allocator ANDROID_EMU_vulkan_free_memory_sync ANDROID_EMU_vulkan_shader_float16_int8 ANDROID_EMU_vulkan_async_queue_submit ANDROID_EMU_vulkan_queue_submit_with_commands ANDROID_EMU_sync_buffer_data ANDROID_EMU_vulkan_async_qsri ANDROID_EMU_read_color_buffer_dma ANDROID_EMU_hwc_color_transform GL_OES_EGL_image_external_essl3 GL_OES_vertex_array_object GL_KHR_texture_compression_astc_ldr ANDROID_EMU_host_side_tracing ANDROID_EMU_gles_max_version_3_0 
+12-02 10:47:52.860  5394  5594 W OpenGLRenderer: Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-02 10:47:52.863  5394  5594 D EGL_emulation: eglCreateContext: 0x744235574550: maj 3 min 0 rcv 3
+12-02 10:47:52.864  5394  5594 D EGL_emulation: eglMakeCurrent: 0x744235574550: ver 3 0 (tinfo 0x744455f0c080) (first time)
+12-02 10:47:52.873  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.onegoogle#com.android.vending
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: [46] Failed to schedule LogFlushJob
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.877  5139  5178 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.896  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.android.vending
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: [41] Failed to schedule LogFlushJob
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.899  5139  5173 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.899  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.onegoogle.consent#com.android.vending
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: [41] Failed to schedule LogFlushJob
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: java.lang.IllegalArgumentException: Tried to schedule job for non-existent component: ComponentInfo{com.android.vending/com.google.android.finsky.instantapps.metrics.LogFlushJob}
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3015)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.createException(Parcel.java:2995)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2978)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.os.Parcel.readException(Parcel.java:2920)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.app.job.IJobScheduler$Stub$Proxy.schedule(IJobScheduler.java:263)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at android.app.JobSchedulerImpl.schedule(JobSchedulerImpl.java:50)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bfax.b(PG:92)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bfbf.f(PG:52)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bfbf.d(PG:52)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bfav.a(PG:20)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at caan.f(PG:12)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bzyg.i(PG:40)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at bzye.run(PG:18)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at caaa.run(PG:11)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at caab.run(PG:34)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1137)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:637)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at ahqt.run(PG:424)
+12-02 10:47:52.903  5139  5173 E Finsky:instant_app_inst: 	at java.lang.Thread.run(Thread.java:1012)
+12-02 10:47:52.910  1159  4536 I NearbyConnections: Runtime state initialization complete. Nearby connections setting is disabled
+12-02 10:47:52.910  1159  5559 I NearbyMediums: ModuleInitializer handles incoming intent com.google.android.gms.phenotype.com.google.android.gms.nearby.COMMITTED
+12-02 10:47:52.911  1159  2260 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:52.919  1801  2335 I NearbyFastPair: (REDACTED) TaskSchedulerUtils cancelTask %s success.
+12-02 10:47:52.920  1843  2303 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.personalization.footprints#com.android.vending
+12-02 10:47:52.923  1159  1159 I NearbyFastPair: DynamicSupportModule: doReceive update intent [CONTEXT service_id=265 ]
+12-02 10:47:52.931  1159  5457 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate start [CONTEXT service_id=265 ]
+12-02 10:47:52.934  1159  5457 I NearbyFastPair: DynamicSupportModule: onSupportStateUpdate end [CONTEXT service_id=265 ]
+12-02 10:47:52.940  5420  5420 I DeviceCapture: got bitmap, returning
+12-02 10:47:52.941  5420  5459 D FileTestStorage: openOutputFile from /sdcard/Android/media/com.example.practice21/additional_test_output/view-op-error-1.png
+12-02 10:47:52.943  1801  5492 I NearbySharing: onBindSlice failed since shareTargets is empty
+12-02 10:47:52.945  1801  5492 I NearbySharing: Granted slice and uri permissions to android
+12-02 10:47:52.945  1801  5492 I NearbySharing: Granted slice and uri permissions to com.google.android.apps.nbu.files
+12-02 10:47:52.946  1801  5492 I NearbySharing: com.google.android.gms.nearby.sharing.receive.SamsungQrCodeActivity enable=false
+12-02 10:47:52.949  1159  1159 I NearbySharing: ReceiveSurfaceService started
+12-02 10:47:52.949  1159  1159 I NearbySharing: SendSurfaceService started
+12-02 10:47:52.951  1159  1173 I .gms.persistent: Background concurrent copying GC freed 673768(33MB) AllocSpace objects, 46(3948KB) LOS objects, 49% free, 23MB/46MB, paused 2.484ms,17us total 213.304ms
+12-02 10:47:52.953  1801  1801 I NearbySharing: SharingTileService created.
+12-02 10:47:52.954  1801  5492 I NearbySharing: Runtime state initialization complete. Sharing is enabled.
+12-02 10:47:52.963  1159  2274 D TrafficStats: tagSocket(74) with statsTag=0x4008100, statsUid=-1
+12-02 10:47:52.974  1333  1865 W MediaProvider: isAppCloneUserPair for user 0: false
+12-02 10:47:52.975  1333  1865 W MediaProvider: isAppCloneUserPair for user 0: false
+12-02 10:47:52.982  1333  1865 W MediaProvider: isAppCloneUserPair for user 0: false
+12-02 10:47:52.985  1159  1207 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:52.998  1159  1207 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-02 10:47:53.023  2477  2536 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10164; state: ENABLED
+12-02 10:47:53.023  1214  1452 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.dialer
+12-02 10:47:53.025  1404  1466 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 1000; state: ENABLED
+12-02 10:47:53.026   908  5435 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10167; state: ENABLED
+12-02 10:47:53.033  1159  2274 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-02 10:47:53.033  1159  2274 W Conscrypt: 	at com.google.android.gms.org.conscrypt.Platform.setSocketWriteTimeout(:com.google.android.gms@261332032@26.13.32 (190800-895912391):204)
+12-02 10:47:53.033  1159  2274 W Conscrypt: 	at com.google.android.gms.org.conscrypt.ConscryptFileDescriptorSocket.setSoWriteTimeout(:com.google.android.gms@261332032@26.13.32 (190800-895912391):4)
+12-02 10:47:53.040   748   770 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 1073; state: ENABLED
+12-02 10:47:53.042  1620  5134 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10120; state: ENABLED
+12-02 10:47:53.043   856   893 D CompatibilityChangeReporter: Compat change id reported: 150939131; UID 10168; state: ENABLED
+12-02 10:47:53.046  1296  1936 I DownloadManager: DownloadManager$3.onProgress():537 Downloading __KLP_manifest_delight__en-840 with size 479
+12-02 10:47:53.062  1159  1159 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.aang.impl.deviceaccount.DeviceAccountTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-02 10:47:53.062  1159  1159 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.aang.impl.deviceaccount.DeviceAccountTaskService.ACTION_TASK_READY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-02 10:47:53.062  5420  5420 I ViewInteraction: Checking 'MatchesViewAssertion{viewMatcher=(view has effective visibility <VISIBLE> and view.getGlobalVisibleRect() to return non-empty rectangle)}' assertion on view view.getId() is <2131099714/com.example.practice21:id/quotesRecyclerView>
+12-02 10:47:53.065  1159  5500 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-02 10:47:53.071  5420  5420 I ViewInteraction: Checking 'androidx.test.espresso.assertion.ViewAssertions$DoesNotExistViewAssertion@7df8f86' assertion on view view.getId() is <2131099703/com.example.practice21:id/loginButton>
+12-02 10:47:53.084  5420  5420 D LifecycleMonitor: Lifecycle status change: com.example.practice21.QuotesActivity@8a54092 in: PAUSED
+12-02 10:47:53.095   992  1050 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-02 10:47:53.102  1335  2229 I AiAiEcho: Predicting[0]: 
+12-02 10:47:53.103  1335  2229 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-02 10:47:53.111  5420  5459 I TestRunner: finished: successfulLoginOpensQuotes(com.example.practice21.LoginActivityTest)

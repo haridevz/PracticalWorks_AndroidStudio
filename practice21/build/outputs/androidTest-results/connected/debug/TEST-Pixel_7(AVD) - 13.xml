@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="3" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-02T10:47:54" hostname="localhost">
+  <testsuite name="com.example.practice21.LoginActivityTest" tests="3" failures="0" errors="0" skipped="0" time="4.345" timestamp="2026-12-02T10:47:54" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5572" />
+    </properties>
+    <testcase name="rejectedLoginStaysOnAuthorizationScreen" classname="com.example.practice21.LoginActivityTest" time="2.567" />
+    <testcase name="successfulLoginOpensQuotes" classname="com.example.practice21.LoginActivityTest" time="1.414" />
+    <testcase name="loginButtonIsAvailable" classname="com.example.practice21.LoginActivityTest" time="0.364" />
+  </testsuite>
+</testsuites>

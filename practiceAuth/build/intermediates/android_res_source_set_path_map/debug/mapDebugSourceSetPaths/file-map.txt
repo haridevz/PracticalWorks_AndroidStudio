@@ -1,0 +1,9 @@
+com.example.practiceauth.practiceAuth-pngs-0 E:\AndroidFinishings\practiceAuth\build\generated\res\pngs\debug
+com.example.practiceauth.practiceAuth-updated_navigation_xml-1 E:\AndroidFinishings\practiceAuth\build\generated\updated_navigation_xml\debug
+com.example.practiceauth.practiceAuth-mergeDebugResources-2 E:\AndroidFinishings\practiceAuth\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.practiceauth.practiceAuth-mergeDebugResources-3 E:\AndroidFinishings\practiceAuth\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.practiceauth.practiceAuth-debug-4 E:\AndroidFinishings\practiceAuth\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.practiceauth.practiceAuth-debug-5 E:\AndroidFinishings\practiceAuth\build\intermediates\packaged_res\debug\packageDebugResources
+com.example.practiceauth.practiceAuth-debug-6 E:\AndroidFinishings\practiceAuth\src\debug\res
+com.example.practiceauth.practiceAuth-main-7 E:\AndroidFinishings\practiceAuth\src\main\res
+gradleHome-0 C:\Users\debug\.gradle

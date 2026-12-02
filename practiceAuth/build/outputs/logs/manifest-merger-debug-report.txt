@@ -1,0 +1,14 @@
+-- Merging decision tree log ---
+manifest
+ADDED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml:2:1-13
+INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml:2:1-13
+	package
+		INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml
+uses-sdk
+INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml
+INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from E:\AndroidFinishings\practiceAuth\src\main\AndroidManifest.xml

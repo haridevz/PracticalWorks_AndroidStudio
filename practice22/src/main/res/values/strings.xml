@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice22_name">Practice 22</string>
+    <string name="quotes_title">Quotes</string>
+    <string name="edit_author">Author</string>
+    <string name="edit_quote">Quote</string>
+    <string name="save_quote">Save</string>
+    <string name="empty_quotes">Список цитат пуст</string>
+    <string name="field_required">Заполните поле</string>
+    <string name="error_save_quote">Не удалось сохранить цитату. %1$s</string>
+</resources>

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_bg_edit_field.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/bg_edit_field.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/layout_item_quote.xml.flat",
+        "source": "com.example.practice22-main-28:/layout/item_quote.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/layout_activity_edit_quote.xml.flat",
+        "source": "com.example.practice22-main-28:/layout/activity_edit_quote.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/layout_activity_login.xml.flat",
+        "source": "com.example.practice22-main-28:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_ic_eye.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/font_nunito_sans_variable.ttf.flat",
+        "source": "com.example.practice22-main-28:/font/nunito_sans_variable.ttf"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/layout_activity_quotes.xml.flat",
+        "source": "com.example.practice22-main-28:/layout/activity_quotes.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_ic_logo.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/font_merriweather.xml.flat",
+        "source": "com.example.practice22-main-28:/font/merriweather.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_bg_quote_editor.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/bg_quote_editor.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/font_merriweather_variable.ttf.flat",
+        "source": "com.example.practice22-main-28:/font/merriweather_variable.ttf"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_ic_eye_off.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/ic_eye_off.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/drawable_ic_back.xml.flat",
+        "source": "com.example.practice22-main-28:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.practice22-debug-26:/font_nunito_sans.xml.flat",
+        "source": "com.example.practice22-main-28:/font/nunito_sans.xml"
+    }
+]

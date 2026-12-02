@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="practice23_name">Practice 23</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_logout">Выйти из аккаунта</string>
+    <string name="take_profile_photo">Сделать фото профиля</string>
+    <string name="change_profile_photo">Изменить фото профиля</string>
+    <string name="error_no_camera">Приложение камеры недоступно</string>
+    <string name="error_photo_save">Не удалось сохранить фото профиля</string>
+</resources>

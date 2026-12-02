@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "com.example.practice22-mergeDebugResources-25:/layout/activity_login.xml",
+        "source": "com.example.practice22-main-28:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.example.practice22-mergeDebugResources-25:/layout/activity_quotes.xml",
+        "source": "com.example.practice22-main-28:/layout/activity_quotes.xml"
+    },
+    {
+        "merged": "com.example.practice22-mergeDebugResources-25:/layout/item_quote.xml",
+        "source": "com.example.practice22-main-28:/layout/item_quote.xml"
+    },
+    {
+        "merged": "com.example.practice22-mergeDebugResources-25:/layout/activity_edit_quote.xml",
+        "source": "com.example.practice22-main-28:/layout/activity_edit_quote.xml"
+    }
+]

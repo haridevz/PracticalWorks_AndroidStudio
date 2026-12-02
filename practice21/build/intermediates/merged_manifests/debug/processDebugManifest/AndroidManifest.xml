@@ -22,7 +22,6 @@
         android:debuggable="true"
         android:extractNativeLibs="false"
         android:label="Practice 21"
-        android:testOnly="true"
         android:theme="@style/Theme.Practice21"
         android:usesCleartextTraffic="true" >
         <activity

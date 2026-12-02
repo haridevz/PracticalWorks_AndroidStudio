@@ -21,3 +21,6 @@ include(":practice17")
 include(":practice19")
 include(":practice20")
 include(":practice21")
+
+include(":practice22")
+include(":practice23")

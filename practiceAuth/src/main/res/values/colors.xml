@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="white">#FFFFFF</color>
+    <color name="primary">#242424</color>
+    <color name="black_font">#303030</color>
+    <color name="grey">#808080</color>
+    <color name="grey_2">#909090</color>
+    <color name="grey_4">#BDBDBD</color>
+    <color name="button_shadow">#40303030</color>
+</resources>
